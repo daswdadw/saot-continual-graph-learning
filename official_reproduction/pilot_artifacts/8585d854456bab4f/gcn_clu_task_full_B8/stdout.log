@@ -1,0 +1,3 @@
+STAGE_DONE gcn_clu 1 2 AP 1.0
+STAGE_DONE gcn_clu 2 2 AP 0.96875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/8585d854456bab4f/gcn_clu_task_full_B8 0.96875 0.0

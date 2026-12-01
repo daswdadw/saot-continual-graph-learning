@@ -1,0 +1,6 @@
+dataset,scenario,variant,seed,AP,AF,run_dir
+CoraFull-CL,class-il,w/ Cosine,42,0.19365148320794107,-0.10844360500135843,results/ablation/ablation/w_cosine/seed_42
+CoraFull-CL,class-il,w/ MSE,42,0.20067552900207894,-0.11482926077373765,results/ablation/ablation/w_mse/seed_42
+CoraFull-CL,class-il,w/o Optimal Transport,42,0.19357758276164533,-0.11326312712010216,results/ablation/ablation/w_o_optimal_transport/seed_42
+CoraFull-CL,class-il,w/o Cross-task Distillation,42,0.19277067559638195,-0.11477629643152742,results/ablation/ablation/w_o_cross_task_distillation/seed_42
+CoraFull-CL,class-il,SAOT (ours),42,0.180823076409953,-0.13157216103418784,results/ablation/ablation/saot_ours/seed_42

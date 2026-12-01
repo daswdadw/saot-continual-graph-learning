@@ -1,0 +1,24 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 0.7891823769314215,
+    "evaluation_seconds": 0.14469350001309067,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 0.006023466004990041,
+    "evaluation_seconds": 0.00786144903395325,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  }
+]

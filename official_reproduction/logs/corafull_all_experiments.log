@@ -1,0 +1,28 @@
+nohup: ignoring input
+JOB 1 320 joint_corafull_class_s42_full_0c9cbd1efc2f540d
+JOB 2 320 joint_corafull_class_s43_full_dc9d79c9703dcd94
+JOB 3 320 joint_corafull_class_s44_full_44d6f628adf2ce37
+JOB 4 320 joint_corafull_class_s45_full_b9405fec4b31ea30
+JOB 5 320 joint_corafull_class_s46_full_688dddf1e403e9db
+JOB 6 320 joint_corafull_task_s42_full_a943169888d44141
+JOB 7 320 joint_corafull_task_s43_full_74bf0eabea306129
+JOB 8 320 joint_corafull_task_s44_full_93d6d13350470185
+JOB 9 320 joint_corafull_task_s45_full_a7acfbdb02d39d41
+JOB 10 320 joint_corafull_task_s46_full_7a2e0e7cc2e78b74
+JOB 11 320 twp_corafull_class_s42_full_ba519364e7d453e1
+JOB 12 320 twp_corafull_class_s43_full_a05cb2adaf6045a5
+JOB 13 320 twp_corafull_class_s44_full_d3f2554644e01642
+JOB 14 320 twp_corafull_class_s45_full_1033cfb29c75cf7b
+JOB 15 320 twp_corafull_class_s46_full_f0e79aeab1643d1e
+JOB 16 320 twp_corafull_task_s42_full_76647a7d189fae90
+JOB 17 320 twp_corafull_task_s43_full_8d7a02bf7aad5378
+JOB 18 320 twp_corafull_task_s44_full_db49916a03e1b5f1
+JOB 19 320 twp_corafull_task_s45_full_7572aac9adc7dece
+VERIFIED 28 EXPECTED 320 MISSING 292 INVALID 0
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/experiment_queue.py", line 189, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/experiment_queue.py", line 182, in main
+    raise RuntimeError(f'Job failed: {job["id"]}. See {target / "stdout.log"}')
+RuntimeError: Job failed: twp_corafull_task_s45_full_7572aac9adc7dece. See /root/saot-continual-graph-learning/official_reproduction/official_results/twp_corafull_task_s45_full_7572aac9adc7dece/stdout.log

@@ -1,0 +1,4 @@
+n_classes 2
+STAGE_DONE twp 1 2 AP 0.625
+STAGE_DONE twp 2 2 AP 0.1875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/3d5df52e6af52160/twp_class_full_B8 0.1875 -0.5

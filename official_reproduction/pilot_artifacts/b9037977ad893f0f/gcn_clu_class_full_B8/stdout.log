@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_static_ssl.py", line 98, in run
+    loss=F.l1_loss(pred,yy)*100 if method=='gcn_comp' else F.cross_entropy(pred,yy)
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/functional.py", line 3462, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotImplementedError: "nll_loss_forward_reduce_cuda_kernel_2d_index" not implemented for 'Int'

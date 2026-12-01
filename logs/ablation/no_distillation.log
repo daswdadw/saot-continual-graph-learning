@@ -1,0 +1,25 @@
+nohup: ignoring input
+START no-distillation 42
+{
+  "output": "results/ablation_saot/saot/CoraFull-CL/class-il/seed_42",
+  "final_loss": 0.0048097106628119946,
+  "average_performance": 0.08473318360213722,
+  "average_forgetting": -0.08337756262763459
+}
+END no-distillation 42
+START no-distillation 43
+{
+  "output": "results/ablation_saot/saot/CoraFull-CL/class-il/seed_43",
+  "final_loss": 0.008016851730644703,
+  "average_performance": 0.10812804086932114,
+  "average_forgetting": -0.08540473505854607
+}
+END no-distillation 43
+START no-distillation 44
+{
+  "output": "results/ablation_saot/saot/CoraFull-CL/class-il/seed_44",
+  "final_loss": 0.0037017737049609423,
+  "average_performance": 0.08792551133249488,
+  "average_forgetting": -0.0932160499779617
+}
+END no-distillation 44

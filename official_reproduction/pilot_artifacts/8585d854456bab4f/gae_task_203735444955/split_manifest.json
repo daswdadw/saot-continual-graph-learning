@@ -1,0 +1,19 @@
+{
+  "dataset": "corafull",
+  "seed": 42,
+  "tasks": [
+    {
+      "file": "task00.pt",
+      "sha256": "52d5833f1e10eada2b86c50d9cd833bb779e6045509f2847037b4024059a215f",
+      "nodes": 80,
+      "edges": 640
+    },
+    {
+      "file": "task01.pt",
+      "sha256": "c3454bfcbb9ce527cb05a75135483460c9a1fb4d3139a2f556c2ba5e5a2c6cda",
+      "nodes": 80,
+      "edges": 640
+    }
+  ],
+  "source": "synthetic integration pilot; never paper evidence"
+}

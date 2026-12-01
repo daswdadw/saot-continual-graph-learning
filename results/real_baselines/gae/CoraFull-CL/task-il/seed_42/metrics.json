@@ -1,0 +1,10 @@
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9311040333339147,
+  "average_forgetting": 0.017230375724680284,
+  "final_loss": 0.8884477019309998,
+  "smoke_test": false
+}

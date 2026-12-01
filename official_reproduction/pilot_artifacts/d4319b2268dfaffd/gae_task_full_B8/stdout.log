@@ -1,0 +1,3 @@
+STAGE_DONE gae 1 2 AP 1.0
+STAGE_DONE gae 2 2 AP 0.96875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gae_task_full_B8 0.96875 -0.0625

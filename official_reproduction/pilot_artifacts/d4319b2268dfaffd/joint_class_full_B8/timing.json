@@ -1,0 +1,24 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 1.470567509997636,
+    "evaluation_seconds": 0.05582527595106512,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 0.016477965051308274,
+    "evaluation_seconds": 0.002617583959363401,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  }
+]

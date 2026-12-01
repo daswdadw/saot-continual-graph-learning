@@ -30,10 +30,12 @@ def _sinkhorn(cost: Tensor, epsilon: float = 0.05, iterations: int = 80,
 
 
 def _gw_linearized_cost(a1: Tensor, a2: Tensor, pi: Tensor) -> Tensor:
-    """Linearized GW cost ``L(A1,A2) ⊗ pi`` from Equation 4."""
-    # C_ijkl = |A1_ik - A2_jl|; contraction over k,l with pi_kl.
-    cost_tensor = (a1[:, :, None, None] - a2[None, None, :, :]).abs()
-    return torch.einsum("ikjl,kl->ij", cost_tensor, pi)
+    row_mass = pi.sum(dim=1)
+    col_mass = pi.sum(dim=0)
+    term_a1 = (a1 @ row_mass)[:, None]
+    term_a2 = (a2 @ col_mass)[None, :]
+    cross = a1 @ pi @ a2.transpose(0, 1)
+    return (term_a1 + term_a2 - 2.0 * cross).abs()
 
 
 def fused_gromov_wasserstein_plan(

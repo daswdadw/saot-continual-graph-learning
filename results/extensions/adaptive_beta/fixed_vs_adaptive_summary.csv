@@ -1,0 +1,3 @@
+mode,dataset,scenario,AP_mean,AP_std,AF_mean,AF_std,n
+adaptive,CoraFull-CL,class-il,0.18629402119134153,0.0,-0.13511427913737648,0.0,1
+fixed,CoraFull-CL,class-il,0.1839432904762881,0.0,-0.11912197510109228,0.0,1

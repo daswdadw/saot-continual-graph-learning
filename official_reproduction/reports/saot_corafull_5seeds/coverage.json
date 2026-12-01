@@ -1,0 +1,17 @@
+{
+  "expected": 10,
+  "verified": 10,
+  "missing": [],
+  "invalid": [],
+  "blocked_methods": [
+    "riegrace: verified public author code not located"
+  ],
+  "whole_paper_complete": false,
+  "all_available_adapter_jobs_complete": true,
+  "protocol_verified": false,
+  "limitations": [
+    "Author exact split/hyperparameter files unavailable.",
+    "TRACE public toy release and TACO temporal-data source require declared adaptations.",
+    "Adapters have not been executed locally; AutoDL gates required."
+  ]
+}

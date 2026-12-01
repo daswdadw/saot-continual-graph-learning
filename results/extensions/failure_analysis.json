@@ -1,0 +1,223 @@
+{
+  "run_dir": "results/saot/CoraFull-CL/class-il/seed_42",
+  "worst_tasks": [
+    {
+      "task_index": 3,
+      "acc_after_own_task": 0.83221477,
+      "acc_final": 0.24161074,
+      "forgetting": -0.59060403
+    },
+    {
+      "task_index": 2,
+      "acc_after_own_task": 0.57522124,
+      "acc_final": 0.09734513,
+      "forgetting": -0.47787610999999997
+    },
+    {
+      "task_index": 12,
+      "acc_after_own_task": 0.49090907,
+      "acc_final": 0.11818182,
+      "forgetting": -0.37272725
+    }
+  ],
+  "all_tasks": [
+    {
+      "task_index": 3,
+      "acc_after_own_task": 0.83221477,
+      "acc_final": 0.24161074,
+      "forgetting": -0.59060403
+    },
+    {
+      "task_index": 2,
+      "acc_after_own_task": 0.57522124,
+      "acc_final": 0.09734513,
+      "forgetting": -0.47787610999999997
+    },
+    {
+      "task_index": 12,
+      "acc_after_own_task": 0.49090907,
+      "acc_final": 0.11818182,
+      "forgetting": -0.37272725
+    },
+    {
+      "task_index": 6,
+      "acc_after_own_task": 0.27586207,
+      "acc_final": 0.03448276,
+      "forgetting": -0.24137931
+    },
+    {
+      "task_index": 1,
+      "acc_after_own_task": 0.23913044,
+      "acc_final": 0.0,
+      "forgetting": -0.23913044
+    },
+    {
+      "task_index": 11,
+      "acc_after_own_task": 0.2631579,
+      "acc_final": 0.07894737,
+      "forgetting": -0.18421052999999998
+    },
+    {
+      "task_index": 10,
+      "acc_after_own_task": 0.85501856,
+      "acc_final": 0.68773234,
+      "forgetting": -0.16728621999999993
+    },
+    {
+      "task_index": 7,
+      "acc_after_own_task": 0.2375,
+      "acc_final": 0.0875,
+      "forgetting": -0.15
+    },
+    {
+      "task_index": 22,
+      "acc_after_own_task": 0.29761904,
+      "acc_final": 0.15476191,
+      "forgetting": -0.14285713
+    },
+    {
+      "task_index": 0,
+      "acc_after_own_task": 0.13725491,
+      "acc_final": 0.0,
+      "forgetting": -0.13725491
+    },
+    {
+      "task_index": 24,
+      "acc_after_own_task": 0.28082192,
+      "acc_final": 0.15753424,
+      "forgetting": -0.12328768000000001
+    },
+    {
+      "task_index": 14,
+      "acc_after_own_task": 0.39490446,
+      "acc_final": 0.27388537,
+      "forgetting": -0.12101909
+    },
+    {
+      "task_index": 30,
+      "acc_after_own_task": 0.68085104,
+      "acc_final": 0.5673759,
+      "forgetting": -0.11347513999999992
+    },
+    {
+      "task_index": 28,
+      "acc_after_own_task": 0.16666667,
+      "acc_final": 0.05555556,
+      "forgetting": -0.11111110999999999
+    },
+    {
+      "task_index": 18,
+      "acc_after_own_task": 0.4527027,
+      "acc_final": 0.3445946,
+      "forgetting": -0.10810810000000004
+    },
+    {
+      "task_index": 20,
+      "acc_after_own_task": 0.40372673,
+      "acc_final": 0.29813665,
+      "forgetting": -0.10559007999999998
+    },
+    {
+      "task_index": 4,
+      "acc_after_own_task": 0.08955224,
+      "acc_final": 0.0,
+      "forgetting": -0.08955224
+    },
+    {
+      "task_index": 13,
+      "acc_after_own_task": 0.68936169,
+      "acc_final": 0.62127656,
+      "forgetting": -0.06808513000000005
+    },
+    {
+      "task_index": 8,
+      "acc_after_own_task": 0.06451613,
+      "acc_final": 0.0,
+      "forgetting": -0.06451613
+    },
+    {
+      "task_index": 21,
+      "acc_after_own_task": 0.10638297,
+      "acc_final": 0.06382979,
+      "forgetting": -0.042553179999999996
+    },
+    {
+      "task_index": 19,
+      "acc_after_own_task": 0.14,
+      "acc_final": 0.09999999,
+      "forgetting": -0.040000010000000016
+    },
+    {
+      "task_index": 32,
+      "acc_after_own_task": 0.29885057,
+      "acc_final": 0.26436782,
+      "forgetting": -0.034482750000000006
+    },
+    {
+      "task_index": 31,
+      "acc_after_own_task": 0.28160921,
+      "acc_final": 0.25287357,
+      "forgetting": -0.028735640000000007
+    },
+    {
+      "task_index": 5,
+      "acc_after_own_task": 0.02564103,
+      "acc_final": 0.0,
+      "forgetting": -0.02564103
+    },
+    {
+      "task_index": 15,
+      "acc_after_own_task": 0.62559247,
+      "acc_final": 0.62085313,
+      "forgetting": -0.004739339999999981
+    },
+    {
+      "task_index": 9,
+      "acc_after_own_task": 0.0,
+      "acc_final": 0.0,
+      "forgetting": 0.0
+    },
+    {
+      "task_index": 23,
+      "acc_after_own_task": 0.0,
+      "acc_final": 0.0,
+      "forgetting": 0.0
+    },
+    {
+      "task_index": 25,
+      "acc_after_own_task": 0.0,
+      "acc_final": 0.0,
+      "forgetting": 0.0
+    },
+    {
+      "task_index": 27,
+      "acc_after_own_task": 0.02898551,
+      "acc_final": 0.04347826,
+      "forgetting": 0.014492749999999999
+    },
+    {
+      "task_index": 17,
+      "acc_after_own_task": 0.31724137,
+      "acc_final": 0.35172415,
+      "forgetting": 0.03448277999999999
+    },
+    {
+      "task_index": 29,
+      "acc_after_own_task": 0.2,
+      "acc_final": 0.27368423,
+      "forgetting": 0.07368422999999996
+    },
+    {
+      "task_index": 26,
+      "acc_after_own_task": 0.21176471,
+      "acc_final": 0.32352942,
+      "forgetting": 0.11176471000000002
+    },
+    {
+      "task_index": 16,
+      "acc_after_own_task": 0.19148935,
+      "acc_final": 0.30496454,
+      "forgetting": 0.11347519
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "tasks": 4,
+  "model": "gcn",
+  "final_loss": 2.0805153846740723,
+  "average_performance": 0.19791666977107525,
+  "average_forgetting": 0.02777778108914693,
+  "smoke_test": true
+}

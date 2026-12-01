@@ -1,0 +1,4 @@
+variant,dataset,scenario,AP_mean,AP_std,AF_mean,AF_std,n
+SAOT (ours),CoraFull-CL,class-il,0.19015270546078683,0.0,-0.12084878529148067,0.0,1
+w/o Cross-task Distillation,CoraFull-CL,class-il,0.19152422387685095,0.0,-0.12160987270009868,0.0,1
+w/o Optimal Transport,CoraFull-CL,class-il,0.18912413524729865,0.0,-0.11761862959931879,0.0,1

@@ -1,0 +1,12 @@
+{
+  "class_il": {
+    "AF": -0.034779295325279236,
+    "AP": 0.017935512587428093
+  },
+  "elapsed_seconds": 1.6641368977725506,
+  "note": "Member-1 supervised GCN smoke test for validating the data pipeline; not a SAOT paper reproduction result.",
+  "task_il": {
+    "AF": -3.591179847717285e-06,
+    "AP": 0.5224105715751648
+  }
+}

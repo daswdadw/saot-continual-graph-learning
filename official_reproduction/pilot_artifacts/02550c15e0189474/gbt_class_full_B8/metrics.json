@@ -1,0 +1,29 @@
+{
+  "AP": 1.0,
+  "AF": 0.0,
+  "tasks": 2,
+  "config": {
+    "method": "gbt",
+    "dataset": "corafull",
+    "scenario": "class",
+    "seed": 42,
+    "epochs": 3,
+    "probe_epochs": 5,
+    "lr": 0.001,
+    "alpha": 0.5,
+    "beta": 0.6,
+    "sigma": 0.5,
+    "variant": "full",
+    "buffer": 8,
+    "ot_points": 32,
+    "node_cap": 0,
+    "condense_steps": 2,
+    "source_protocol": "synthetic_integration_pilot"
+  },
+  "training_seconds": 1.1662802040809765,
+  "evaluation_seconds": 0.11294562788680196,
+  "peak_gpu_bytes": 41683456,
+  "protocol": "validation_selected_probe_test_only",
+  "author_exact_protocol_verified": false,
+  "seconds_per_task": 0.5831401020404883
+}

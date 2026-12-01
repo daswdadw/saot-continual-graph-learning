@@ -1,0 +1,15 @@
+{
+  "model": "replay",
+  "seed": 42,
+  "scenario": "task-il",
+  "epochs": 20,
+  "hidden_dim": 128,
+  "embedding_dim": 64,
+  "learning_rate": 0.001,
+  "probe_epochs": 50,
+  "probe_learning_rate": 0.03,
+  "replay_budget": 200,
+  "device": "cuda",
+  "smoke_test": false,
+  "output_root": "results/real_baselines"
+}

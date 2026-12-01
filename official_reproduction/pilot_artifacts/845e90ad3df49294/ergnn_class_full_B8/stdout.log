@@ -1,0 +1,4 @@
+n_classes 2
+STAGE_DONE ergnn 1 2 AP 1.0
+STAGE_DONE ergnn 2 2 AP 0.65625
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/845e90ad3df49294/ergnn_class_full_B8 0.65625 -0.5

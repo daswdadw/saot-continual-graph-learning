@@ -1,0 +1,17 @@
+SAOT CoraFull-CL five-seed experiment manifest
+Dataset: CoraFull-CL; tasks: 35; seeds: 42,43,44,45,46
+Device: AutoDL CUDA GPU; execution: one process at a time
+Code: experiments/train_sequential.py
+Configs: configs/corafull_class_il.yaml plus temporary Task-IL copies derived from it
+Local AutoDL fixes: _disjoint_union dictionary access, CPU/CUDA sampling index placement, memory-safe GW transport computation
+Artifacts per seed: checkpoint.pt, config.json, losses.csv, metrics.json, performance_matrix.csv
+
+[class-il]
+final_loss_mean=0.001788256713; population_std=0.000326307789
+average_performance_mean=0.199994267757; population_std=0.007561955594
+average_forgetting_mean=-0.121452324668; population_std=0.013223783933
+
+[task-il]
+final_loss_mean=0.001790260570; population_std=0.000364960407
+average_performance_mean=0.860366799491; population_std=0.004377336625
+average_forgetting_mean=0.000426401110; population_std=0.005555139307

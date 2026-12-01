@@ -1,0 +1,34 @@
+{
+  "methods": [
+    "joint",
+    "twp",
+    "ergnn",
+    "cat",
+    "taco",
+    "puma",
+    "gae",
+    "dgi",
+    "gbt",
+    "gcn_clu",
+    "gcn_par",
+    "gcn_comp",
+    "trace",
+    "saot"
+  ],
+  "datasets": [
+    "corafull"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "expected_jobs": 320,
+  "blocked": [
+    "RieGrace"
+  ],
+  "paper_complete": false,
+  "settings": "shared clean protocol; upstream adaptation; author exact configuration not released"
+}

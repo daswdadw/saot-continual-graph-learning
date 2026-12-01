@@ -1,0 +1,31 @@
+ADAPTER_SYNTAX_OK
+cuda PASS
+dgl_cuda PASS
+pyg_cuda PASS
+pyg_sparse PASS
+ot PASS
+Saved /root/saot-continual-graph-learning/official_reproduction/runtime_logs/autodl_runtime.json
+This inventory does not mark any experiment complete.
+test_dgl_conversion_preserves_global_ids_and_features (test_data_protocol.SharedTaskTests.test_dgl_conversion_preserves_global_ids_and_features) ... ok
+test_overlap_is_rejected (test_data_protocol.SharedTaskTests.test_overlap_is_rejected) ... ok
+test_pyg_conversion_preserves_labels_and_masks (test_data_protocol.SharedTaskTests.test_pyg_conversion_preserves_labels_and_masks) ... ok
+test_metrics_use_final_row_and_signed_forgetting (test_probe_protocol.ProbeProtocolTests.test_metrics_use_final_row_and_signed_forgetting) ... ok
+test_overlap_is_rejected (test_probe_protocol.ProbeProtocolTests.test_overlap_is_rejected) ... ok
+test_validation_selection_does_not_observe_test_labels (test_probe_protocol.ProbeProtocolTests.test_validation_selection_does_not_observe_test_labels) ... ok
+test_all_available_main_methods_have_both_scenarios_and_five_seeds (test_queue_protocol.ManifestTests.test_all_available_main_methods_have_both_scenarios_and_five_seeds) ... ok
+test_no_duplicate_jobs (test_queue_protocol.ManifestTests.test_no_duplicate_jobs) ... ok
+test_paper_sensitivity_grid_and_zero_buffer_are_present (test_queue_protocol.ManifestTests.test_paper_sensitivity_grid_and_zero_buffer_are_present) ... ok
+test_riegrace_is_never_silently_substituted (test_queue_protocol.ManifestTests.test_riegrace_is_never_silently_substituted) ... ok
+test_no_distillation_is_zero (test_saot_variants.VariantTests.test_no_distillation_is_zero) ... /root/saot-continual-graph-learning/official_reproduction/adapters/test_saot_variants.py:21: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  self.assertEqual(float(loss), 0.)
+ok
+test_teacher_is_detached_and_student_receives_gradient (test_saot_variants.VariantTests.test_teacher_is_detached_and_student_receives_gradient) ... ok
+test_unknown_variant_rejected (test_saot_variants.VariantTests.test_unknown_variant_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.546s
+
+OK
+
+AUTODL_OFFICIAL_ACCEPTANCE_OK

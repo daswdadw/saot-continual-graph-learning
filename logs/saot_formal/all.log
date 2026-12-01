@@ -1,0 +1,81 @@
+nohup: ignoring input
+START saot-class 42
+{
+  "output": "results/saot/CoraFull-CL/class-il/seed_42",
+  "final_loss": 0.0020566231105476618,
+  "average_performance": 0.2031941872090101,
+  "average_forgetting": -0.11013207995497129
+}
+END saot-class 42
+START saot-class 43
+{
+  "output": "results/saot/CoraFull-CL/class-il/seed_43",
+  "final_loss": 0.001226344844326377,
+  "average_performance": 0.21132852004042693,
+  "average_forgetting": -0.10042235835948411
+}
+END saot-class 43
+START saot-class 44
+{
+  "output": "results/saot/CoraFull-CL/class-il/seed_44",
+  "final_loss": 0.001682632602751255,
+  "average_performance": 0.2151664717921189,
+  "average_forgetting": -0.1249144997119027
+}
+END saot-class 44
+START saot-class 45
+{
+  "output": "results/saot/CoraFull-CL/class-il/seed_45",
+  "final_loss": 0.0019235805375501513,
+  "average_performance": 0.19265457649848292,
+  "average_forgetting": -0.13883161991286805
+}
+END saot-class 45
+START saot-class 46
+{
+  "output": "results/saot/CoraFull-CL/class-il/seed_46",
+  "final_loss": 0.0017097259406000376,
+  "average_performance": 0.18964359943888018,
+  "average_forgetting": -0.14747035402037642
+}
+END saot-class 46
+START saot-task 42
+{
+  "output": "results/saot/CoraFull-CL/task-il/seed_42",
+  "final_loss": 0.002457106253132224,
+  "average_performance": 0.8616803884506226,
+  "average_forgetting": 0.0017961474025950713
+}
+END saot-task 42
+START saot-task 43
+{
+  "output": "results/saot/CoraFull-CL/task-il/seed_43",
+  "final_loss": 0.001316277077421546,
+  "average_performance": 0.869064107963017,
+  "average_forgetting": 0.00534357042873607
+}
+END saot-task 43
+START saot-task 44
+{
+  "output": "results/saot/CoraFull-CL/task-il/seed_44",
+  "final_loss": 0.0016261470736935735,
+  "average_performance": 0.8628340670040675,
+  "average_forgetting": 0.004694833475000718
+}
+END saot-task 44
+START saot-task 45
+{
+  "output": "results/saot/CoraFull-CL/task-il/seed_45",
+  "final_loss": 0.001834228285588324,
+  "average_performance": 0.8644753881863185,
+  "average_forgetting": 0.008270884261411779
+}
+END saot-task 45
+START saot-task 46
+{
+  "output": "results/saot/CoraFull-CL/task-il/seed_46",
+  "final_loss": 0.0017504687421023846,
+  "average_performance": 0.8591349465506417,
+  "average_forgetting": 0.0012283132356755873
+}
+END saot-task 46

@@ -1,0 +1,563 @@
+nohup: ignoring input
+PREFLIGHT_OK 2.8.0+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+START class-il 42 2026-11-21T23:05:44+08:00
+seed=42 scenario=class-il task=1/35 loss=0.000024 AP_so_far=0.984127
+seed=42 scenario=class-il task=2/35 loss=0.000139 AP_so_far=0.470588
+seed=42 scenario=class-il task=3/35 loss=0.000270 AP_so_far=0.333333
+seed=42 scenario=class-il task=4/35 loss=0.000761 AP_so_far=0.241150
+seed=42 scenario=class-il task=5/35 loss=0.004354 AP_so_far=0.190604
+seed=42 scenario=class-il task=6/35 loss=0.002522 AP_so_far=0.164179
+seed=42 scenario=class-il task=7/35 loss=0.002455 AP_so_far=0.139194
+seed=42 scenario=class-il task=8/35 loss=0.002097 AP_so_far=0.125000
+seed=42 scenario=class-il task=9/35 loss=0.003175 AP_so_far=0.109722
+seed=42 scenario=class-il task=10/35 loss=0.001595 AP_so_far=0.100000
+seed=42 scenario=class-il task=11/35 loss=0.002055 AP_so_far=0.086364
+seed=42 scenario=class-il task=12/35 loss=0.001714 AP_so_far=0.082714
+seed=42 scenario=class-il task=13/35 loss=0.000935 AP_so_far=0.076923
+seed=42 scenario=class-il task=14/35 loss=0.002055 AP_so_far=0.070779
+seed=42 scenario=class-il task=15/35 loss=0.002274 AP_so_far=0.066667
+seed=42 scenario=class-il task=16/35 loss=0.001229 AP_so_far=0.059315
+seed=42 scenario=class-il task=17/35 loss=0.003748 AP_so_far=0.058266
+seed=42 scenario=class-il task=18/35 loss=0.000842 AP_so_far=0.054768
+seed=42 scenario=class-il task=19/35 loss=0.003664 AP_so_far=0.052269
+seed=42 scenario=class-il task=20/35 loss=0.000549 AP_so_far=0.061759
+seed=42 scenario=class-il task=21/35 loss=0.001362 AP_so_far=0.049395
+seed=42 scenario=class-il task=22/35 loss=0.001172 AP_so_far=0.045455
+seed=42 scenario=class-il task=23/35 loss=0.006950 AP_so_far=0.049304
+seed=42 scenario=class-il task=24/35 loss=0.001610 AP_so_far=0.040675
+seed=42 scenario=class-il task=25/35 loss=0.000980 AP_so_far=0.040000
+seed=42 scenario=class-il task=26/35 loss=0.000972 AP_so_far=0.038198
+seed=42 scenario=class-il task=27/35 loss=0.000163 AP_so_far=0.034792
+seed=42 scenario=class-il task=28/35 loss=0.038235 AP_so_far=0.033613
+seed=42 scenario=class-il task=29/35 loss=0.001146 AP_so_far=0.034483
+seed=42 scenario=class-il task=30/35 loss=0.000189 AP_so_far=0.033333
+seed=42 scenario=class-il task=31/35 loss=0.000230 AP_so_far=0.032258
+seed=42 scenario=class-il task=32/35 loss=0.004157 AP_so_far=0.031028
+seed=42 scenario=class-il task=33/35 loss=0.001024 AP_so_far=0.029955
+seed=42 scenario=class-il task=34/35 loss=0.000206 AP_so_far=0.029074
+seed=42 scenario=class-il task=35/35 loss=0.000217 AP_so_far=0.028736
+{
+  "model": "supervised_gcn",
+  "scenario": "class-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.02873563218329634,
+  "average_forgetting": -0.9820835681851295,
+  "final_loss": 0.00021663126244675368,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.268162250518799,
+  "peak_gpu_memory_bytes": 201902080,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END class-il 42 2026-11-21T23:05:58+08:00
+START class-il 43 2026-11-21T23:05:58+08:00
+seed=43 scenario=class-il task=1/35 loss=0.001975 AP_so_far=0.907609
+seed=43 scenario=class-il task=2/35 loss=0.000575 AP_so_far=0.465517
+seed=43 scenario=class-il task=3/35 loss=0.000523 AP_so_far=0.328767
+seed=43 scenario=class-il task=4/35 loss=0.001395 AP_so_far=0.243056
+seed=43 scenario=class-il task=5/35 loss=0.004722 AP_so_far=0.196875
+seed=43 scenario=class-il task=6/35 loss=0.004785 AP_so_far=0.166667
+seed=43 scenario=class-il task=7/35 loss=0.002120 AP_so_far=0.139610
+seed=43 scenario=class-il task=8/35 loss=0.002429 AP_so_far=0.123264
+seed=43 scenario=class-il task=9/35 loss=0.001219 AP_so_far=0.109375
+seed=43 scenario=class-il task=10/35 loss=0.003071 AP_so_far=0.097500
+seed=43 scenario=class-il task=11/35 loss=0.002908 AP_so_far=0.089307
+seed=43 scenario=class-il task=12/35 loss=0.001735 AP_so_far=0.080623
+seed=43 scenario=class-il task=13/35 loss=0.005754 AP_so_far=0.076214
+seed=43 scenario=class-il task=14/35 loss=0.003050 AP_so_far=0.068842
+seed=43 scenario=class-il task=15/35 loss=0.016287 AP_so_far=0.063517
+seed=43 scenario=class-il task=16/35 loss=0.001063 AP_so_far=0.061224
+seed=43 scenario=class-il task=17/35 loss=0.001855 AP_so_far=0.058824
+seed=43 scenario=class-il task=18/35 loss=0.004086 AP_so_far=0.054825
+seed=43 scenario=class-il task=19/35 loss=0.003896 AP_so_far=0.048925
+seed=43 scenario=class-il task=20/35 loss=0.013267 AP_so_far=0.050000
+seed=43 scenario=class-il task=21/35 loss=0.000810 AP_so_far=0.047497
+seed=43 scenario=class-il task=22/35 loss=0.019630 AP_so_far=0.044171
+seed=43 scenario=class-il task=23/35 loss=0.007645 AP_so_far=0.041249
+seed=43 scenario=class-il task=24/35 loss=0.002560 AP_so_far=0.041819
+seed=43 scenario=class-il task=25/35 loss=0.001126 AP_so_far=0.038276
+seed=43 scenario=class-il task=26/35 loss=0.000387 AP_so_far=0.038462
+seed=43 scenario=class-il task=27/35 loss=0.002911 AP_so_far=0.035937
+seed=43 scenario=class-il task=28/35 loss=0.000434 AP_so_far=0.044201
+seed=43 scenario=class-il task=29/35 loss=0.000852 AP_so_far=0.033924
+seed=43 scenario=class-il task=30/35 loss=0.000412 AP_so_far=0.033333
+seed=43 scenario=class-il task=31/35 loss=0.000770 AP_so_far=0.031836
+seed=43 scenario=class-il task=32/35 loss=0.000948 AP_so_far=0.038526
+seed=43 scenario=class-il task=33/35 loss=0.004470 AP_so_far=0.029929
+seed=43 scenario=class-il task=34/35 loss=0.000127 AP_so_far=0.028799
+seed=43 scenario=class-il task=35/35 loss=0.000652 AP_so_far=0.025595
+{
+  "model": "supervised_gcn",
+  "scenario": "class-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.025595239230564663,
+  "average_forgetting": -0.9752733251627754,
+  "final_loss": 0.0006520487950183451,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.395747900009155,
+  "peak_gpu_memory_bytes": 208427008,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END class-il 43 2026-11-21T23:06:13+08:00
+START class-il 44 2026-11-21T23:06:13+08:00
+seed=44 scenario=class-il task=1/35 loss=0.002445 AP_so_far=0.970874
+seed=44 scenario=class-il task=2/35 loss=0.000213 AP_so_far=0.482143
+seed=44 scenario=class-il task=3/35 loss=0.000089 AP_so_far=0.314815
+seed=44 scenario=class-il task=4/35 loss=0.000288 AP_so_far=0.250000
+seed=44 scenario=class-il task=5/35 loss=0.002354 AP_so_far=0.193750
+seed=44 scenario=class-il task=6/35 loss=0.001263 AP_so_far=0.166667
+seed=44 scenario=class-il task=7/35 loss=0.004155 AP_so_far=0.136778
+seed=44 scenario=class-il task=8/35 loss=0.023482 AP_so_far=0.122047
+seed=44 scenario=class-il task=9/35 loss=0.001959 AP_so_far=0.111111
+seed=44 scenario=class-il task=10/35 loss=0.006715 AP_so_far=0.097573
+seed=44 scenario=class-il task=11/35 loss=0.024623 AP_so_far=0.086681
+seed=44 scenario=class-il task=12/35 loss=0.001145 AP_so_far=0.081481
+seed=44 scenario=class-il task=13/35 loss=0.001039 AP_so_far=0.073317
+seed=44 scenario=class-il task=14/35 loss=0.003081 AP_so_far=0.069925
+seed=44 scenario=class-il task=15/35 loss=0.001800 AP_so_far=0.063670
+seed=44 scenario=class-il task=16/35 loss=0.000213 AP_so_far=0.061862
+seed=44 scenario=class-il task=17/35 loss=0.000720 AP_so_far=0.058824
+seed=44 scenario=class-il task=18/35 loss=0.000191 AP_so_far=0.054815
+seed=44 scenario=class-il task=19/35 loss=0.001824 AP_so_far=0.055192
+seed=44 scenario=class-il task=20/35 loss=0.011583 AP_so_far=0.046704
+seed=44 scenario=class-il task=21/35 loss=0.000882 AP_so_far=0.045805
+seed=44 scenario=class-il task=22/35 loss=0.007558 AP_so_far=0.044377
+seed=44 scenario=class-il task=23/35 loss=0.000269 AP_so_far=0.043011
+seed=44 scenario=class-il task=24/35 loss=0.000324 AP_so_far=0.041159
+seed=44 scenario=class-il task=25/35 loss=0.001130 AP_so_far=0.038442
+seed=44 scenario=class-il task=26/35 loss=0.000250 AP_so_far=0.038462
+seed=44 scenario=class-il task=27/35 loss=0.003118 AP_so_far=0.037037
+seed=44 scenario=class-il task=28/35 loss=0.000754 AP_so_far=0.035406
+seed=44 scenario=class-il task=29/35 loss=0.016242 AP_so_far=0.025862
+seed=44 scenario=class-il task=30/35 loss=0.003320 AP_so_far=0.031667
+seed=44 scenario=class-il task=31/35 loss=0.000192 AP_so_far=0.032079
+seed=44 scenario=class-il task=32/35 loss=0.000480 AP_so_far=0.030882
+seed=44 scenario=class-il task=33/35 loss=0.017445 AP_so_far=0.029447
+seed=44 scenario=class-il task=34/35 loss=0.000635 AP_so_far=0.029585
+seed=44 scenario=class-il task=35/35 loss=0.011086 AP_so_far=0.028037
+{
+  "model": "supervised_gcn",
+  "scenario": "class-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.028037382875170026,
+  "average_forgetting": -0.9695371564696816,
+  "final_loss": 0.011086166836321354,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.733155012130737,
+  "peak_gpu_memory_bytes": 234110976,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END class-il 44 2026-11-21T23:06:27+08:00
+START class-il 45 2026-11-21T23:06:27+08:00
+seed=45 scenario=class-il task=1/35 loss=0.000097 AP_so_far=0.938775
+seed=45 scenario=class-il task=2/35 loss=0.000146 AP_so_far=0.500000
+seed=45 scenario=class-il task=3/35 loss=0.000219 AP_so_far=0.331002
+seed=45 scenario=class-il task=4/35 loss=0.020267 AP_so_far=0.242105
+seed=45 scenario=class-il task=5/35 loss=0.002521 AP_so_far=0.195556
+seed=45 scenario=class-il task=6/35 loss=0.077816 AP_so_far=0.158951
+seed=45 scenario=class-il task=7/35 loss=0.033100 AP_so_far=0.124620
+seed=45 scenario=class-il task=8/35 loss=0.004510 AP_so_far=0.121644
+seed=45 scenario=class-il task=9/35 loss=0.050720 AP_so_far=0.090114
+seed=45 scenario=class-il task=10/35 loss=0.012865 AP_so_far=0.096341
+seed=45 scenario=class-il task=11/35 loss=0.003022 AP_so_far=0.089629
+seed=45 scenario=class-il task=12/35 loss=0.012334 AP_so_far=0.082251
+seed=45 scenario=class-il task=13/35 loss=0.000832 AP_so_far=0.076923
+seed=45 scenario=class-il task=14/35 loss=0.004249 AP_so_far=0.070990
+seed=45 scenario=class-il task=15/35 loss=0.002409 AP_so_far=0.065957
+seed=45 scenario=class-il task=16/35 loss=0.000514 AP_so_far=0.061404
+seed=45 scenario=class-il task=17/35 loss=0.003136 AP_so_far=0.058357
+seed=45 scenario=class-il task=18/35 loss=0.000945 AP_so_far=0.055556
+seed=45 scenario=class-il task=19/35 loss=0.027621 AP_so_far=0.050817
+seed=45 scenario=class-il task=20/35 loss=0.020590 AP_so_far=0.048936
+seed=45 scenario=class-il task=21/35 loss=0.000521 AP_so_far=0.047619
+seed=45 scenario=class-il task=22/35 loss=0.004938 AP_so_far=0.043301
+seed=45 scenario=class-il task=23/35 loss=0.000192 AP_so_far=0.064760
+seed=45 scenario=class-il task=24/35 loss=0.000581 AP_so_far=0.041667
+seed=45 scenario=class-il task=25/35 loss=0.000326 AP_so_far=0.039024
+seed=45 scenario=class-il task=26/35 loss=0.008767 AP_so_far=0.048239
+seed=45 scenario=class-il task=27/35 loss=0.000182 AP_so_far=0.036846
+seed=45 scenario=class-il task=28/35 loss=0.002794 AP_so_far=0.033716
+seed=45 scenario=class-il task=29/35 loss=0.001162 AP_so_far=0.031609
+seed=45 scenario=class-il task=30/35 loss=0.000669 AP_so_far=0.034146
+seed=45 scenario=class-il task=31/35 loss=0.002326 AP_so_far=0.030645
+seed=45 scenario=class-il task=32/35 loss=0.000799 AP_so_far=0.031250
+seed=45 scenario=class-il task=33/35 loss=0.001985 AP_so_far=0.029847
+seed=45 scenario=class-il task=34/35 loss=0.003696 AP_so_far=0.028700
+seed=45 scenario=class-il task=35/35 loss=0.002132 AP_so_far=0.028571
+{
+  "model": "supervised_gcn",
+  "scenario": "class-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.02857142857142857,
+  "average_forgetting": -0.9707949073875651,
+  "final_loss": 0.002132215304300189,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.500310182571411,
+  "peak_gpu_memory_bytes": 224507904,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END class-il 45 2026-11-21T23:06:41+08:00
+START class-il 46 2026-11-21T23:06:41+08:00
+seed=46 scenario=class-il task=1/35 loss=0.006674 AP_so_far=0.951691
+seed=46 scenario=class-il task=2/35 loss=0.002543 AP_so_far=0.477143
+seed=46 scenario=class-il task=3/35 loss=0.000313 AP_so_far=0.328829
+seed=46 scenario=class-il task=4/35 loss=0.000359 AP_so_far=0.247788
+seed=46 scenario=class-il task=5/35 loss=0.001549 AP_so_far=0.195312
+seed=46 scenario=class-il task=6/35 loss=0.020982 AP_so_far=0.156085
+seed=46 scenario=class-il task=7/35 loss=0.002614 AP_so_far=0.136905
+seed=46 scenario=class-il task=8/35 loss=0.009791 AP_so_far=0.122500
+seed=46 scenario=class-il task=9/35 loss=0.000906 AP_so_far=0.108507
+seed=46 scenario=class-il task=10/35 loss=0.001182 AP_so_far=0.098947
+seed=46 scenario=class-il task=11/35 loss=0.000786 AP_so_far=0.090374
+seed=46 scenario=class-il task=12/35 loss=0.001465 AP_so_far=0.082870
+seed=46 scenario=class-il task=13/35 loss=0.007046 AP_so_far=0.073028
+seed=46 scenario=class-il task=14/35 loss=0.026517 AP_so_far=0.060150
+seed=46 scenario=class-il task=15/35 loss=0.011348 AP_so_far=0.058974
+seed=46 scenario=class-il task=16/35 loss=0.000714 AP_so_far=0.062500
+seed=46 scenario=class-il task=17/35 loss=0.000567 AP_so_far=0.058056
+seed=46 scenario=class-il task=18/35 loss=0.001946 AP_so_far=0.051111
+seed=46 scenario=class-il task=19/35 loss=0.000775 AP_so_far=0.051095
+seed=46 scenario=class-il task=20/35 loss=0.003184 AP_so_far=0.046500
+seed=46 scenario=class-il task=21/35 loss=0.000611 AP_so_far=0.046721
+seed=46 scenario=class-il task=22/35 loss=0.005652 AP_so_far=0.045455
+seed=46 scenario=class-il task=23/35 loss=0.002771 AP_so_far=0.042391
+seed=46 scenario=class-il task=24/35 loss=0.000356 AP_so_far=0.040515
+seed=46 scenario=class-il task=25/35 loss=0.001117 AP_so_far=0.039830
+seed=46 scenario=class-il task=26/35 loss=0.000272 AP_so_far=0.037887
+seed=46 scenario=class-il task=27/35 loss=0.000674 AP_so_far=0.036684
+seed=46 scenario=class-il task=28/35 loss=0.000493 AP_so_far=0.035714
+seed=46 scenario=class-il task=29/35 loss=0.000259 AP_so_far=0.033807
+seed=46 scenario=class-il task=30/35 loss=0.006979 AP_so_far=0.034183
+seed=46 scenario=class-il task=31/35 loss=0.001092 AP_so_far=0.032101
+seed=46 scenario=class-il task=32/35 loss=0.001556 AP_so_far=0.030134
+seed=46 scenario=class-il task=33/35 loss=0.000262 AP_so_far=0.028665
+seed=46 scenario=class-il task=34/35 loss=0.000249 AP_so_far=0.029057
+seed=46 scenario=class-il task=35/35 loss=0.000155 AP_so_far=0.027937
+{
+  "model": "supervised_gcn",
+  "scenario": "class-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.027936507974352154,
+  "average_forgetting": -0.9675050185007208,
+  "final_loss": 0.00015518661530222744,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.42041277885437,
+  "peak_gpu_memory_bytes": 200462336,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END class-il 46 2026-11-21T23:06:55+08:00
+START task-il 42 2026-11-21T23:06:55+08:00
+seed=42 scenario=task-il task=1/35 loss=0.000024 AP_so_far=0.984127
+seed=42 scenario=task-il task=2/35 loss=0.000003 AP_so_far=0.956816
+seed=42 scenario=task-il task=3/35 loss=0.000000 AP_so_far=0.954093
+seed=42 scenario=task-il task=4/35 loss=0.000014 AP_so_far=0.927364
+seed=42 scenario=task-il task=5/35 loss=0.000056 AP_so_far=0.916567
+seed=42 scenario=task-il task=6/35 loss=0.000007 AP_so_far=0.941817
+seed=42 scenario=task-il task=7/35 loss=0.000012 AP_so_far=0.949551
+seed=42 scenario=task-il task=8/35 loss=0.000000 AP_so_far=0.940671
+seed=42 scenario=task-il task=9/35 loss=0.000027 AP_so_far=0.930882
+seed=42 scenario=task-il task=10/35 loss=0.000000 AP_so_far=0.944561
+seed=42 scenario=task-il task=11/35 loss=0.000004 AP_so_far=0.944414
+seed=42 scenario=task-il task=12/35 loss=0.000008 AP_so_far=0.936482
+seed=42 scenario=task-il task=13/35 loss=0.000036 AP_so_far=0.942041
+seed=42 scenario=task-il task=14/35 loss=0.000002 AP_so_far=0.927029
+seed=42 scenario=task-il task=15/35 loss=0.000012 AP_so_far=0.919203
+seed=42 scenario=task-il task=16/35 loss=0.000028 AP_so_far=0.921726
+seed=42 scenario=task-il task=17/35 loss=0.002323 AP_so_far=0.898988
+seed=42 scenario=task-il task=18/35 loss=0.000003 AP_so_far=0.902877
+seed=42 scenario=task-il task=19/35 loss=0.000039 AP_so_far=0.914524
+seed=42 scenario=task-il task=20/35 loss=0.000036 AP_so_far=0.908257
+seed=42 scenario=task-il task=21/35 loss=0.000007 AP_so_far=0.928221
+seed=42 scenario=task-il task=22/35 loss=0.000020 AP_so_far=0.925569
+seed=42 scenario=task-il task=23/35 loss=0.002546 AP_so_far=0.923800
+seed=42 scenario=task-il task=24/35 loss=0.000118 AP_so_far=0.928071
+seed=42 scenario=task-il task=25/35 loss=0.000002 AP_so_far=0.925107
+seed=42 scenario=task-il task=26/35 loss=0.000016 AP_so_far=0.922097
+seed=42 scenario=task-il task=27/35 loss=0.000000 AP_so_far=0.924577
+seed=42 scenario=task-il task=28/35 loss=0.003658 AP_so_far=0.937960
+seed=42 scenario=task-il task=29/35 loss=0.000013 AP_so_far=0.938874
+seed=42 scenario=task-il task=30/35 loss=0.000003 AP_so_far=0.938236
+seed=42 scenario=task-il task=31/35 loss=0.000000 AP_so_far=0.942911
+seed=42 scenario=task-il task=32/35 loss=0.000021 AP_so_far=0.940353
+seed=42 scenario=task-il task=33/35 loss=0.000003 AP_so_far=0.934908
+seed=42 scenario=task-il task=34/35 loss=0.000003 AP_so_far=0.936571
+seed=42 scenario=task-il task=35/35 loss=0.000000 AP_so_far=0.936204
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9362035461834499,
+  "average_forgetting": -0.04251364224097308,
+  "final_loss": 1.45699559084278e-07,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.23737120628357,
+  "peak_gpu_memory_bytes": 201903104,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END task-il 42 2026-11-21T23:07:09+08:00
+START task-il 43 2026-11-21T23:07:09+08:00
+seed=43 scenario=task-il task=1/35 loss=0.001975 AP_so_far=0.907609
+seed=43 scenario=task-il task=2/35 loss=0.000252 AP_so_far=0.816685
+seed=43 scenario=task-il task=3/35 loss=0.000003 AP_so_far=0.894228
+seed=43 scenario=task-il task=4/35 loss=0.000081 AP_so_far=0.900132
+seed=43 scenario=task-il task=5/35 loss=0.000081 AP_so_far=0.844867
+seed=43 scenario=task-il task=6/35 loss=0.000030 AP_so_far=0.859920
+seed=43 scenario=task-il task=7/35 loss=0.000037 AP_so_far=0.910131
+seed=43 scenario=task-il task=8/35 loss=0.000105 AP_so_far=0.924413
+seed=43 scenario=task-il task=9/35 loss=0.000153 AP_so_far=0.925783
+seed=43 scenario=task-il task=10/35 loss=0.000009 AP_so_far=0.911726
+seed=43 scenario=task-il task=11/35 loss=0.000034 AP_so_far=0.920371
+seed=43 scenario=task-il task=12/35 loss=0.000043 AP_so_far=0.917740
+seed=43 scenario=task-il task=13/35 loss=0.000542 AP_so_far=0.922976
+seed=43 scenario=task-il task=14/35 loss=0.000094 AP_so_far=0.889609
+seed=43 scenario=task-il task=15/35 loss=0.005627 AP_so_far=0.908133
+seed=43 scenario=task-il task=16/35 loss=0.000002 AP_so_far=0.916126
+seed=43 scenario=task-il task=17/35 loss=0.000002 AP_so_far=0.927532
+seed=43 scenario=task-il task=18/35 loss=0.000001 AP_so_far=0.934506
+seed=43 scenario=task-il task=19/35 loss=0.000170 AP_so_far=0.929869
+seed=43 scenario=task-il task=20/35 loss=0.002264 AP_so_far=0.922975
+seed=43 scenario=task-il task=21/35 loss=0.000000 AP_so_far=0.924854
+seed=43 scenario=task-il task=22/35 loss=0.003009 AP_so_far=0.924324
+seed=43 scenario=task-il task=23/35 loss=0.006087 AP_so_far=0.925454
+seed=43 scenario=task-il task=24/35 loss=0.000021 AP_so_far=0.923099
+seed=43 scenario=task-il task=25/35 loss=0.000013 AP_so_far=0.933521
+seed=43 scenario=task-il task=26/35 loss=0.000022 AP_so_far=0.941903
+seed=43 scenario=task-il task=27/35 loss=0.000014 AP_so_far=0.946391
+seed=43 scenario=task-il task=28/35 loss=0.000001 AP_so_far=0.942811
+seed=43 scenario=task-il task=29/35 loss=0.000008 AP_so_far=0.945175
+seed=43 scenario=task-il task=30/35 loss=0.000000 AP_so_far=0.948086
+seed=43 scenario=task-il task=31/35 loss=0.000012 AP_so_far=0.926073
+seed=43 scenario=task-il task=32/35 loss=0.000226 AP_so_far=0.922047
+seed=43 scenario=task-il task=33/35 loss=0.003984 AP_so_far=0.921423
+seed=43 scenario=task-il task=34/35 loss=0.000000 AP_so_far=0.918032
+seed=43 scenario=task-il task=35/35 loss=0.000018 AP_so_far=0.917974
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.9179735456194197,
+  "average_forgetting": -0.0511973219759324,
+  "final_loss": 1.7947853848454542e-05,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.476042985916138,
+  "peak_gpu_memory_bytes": 208428032,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END task-il 43 2026-11-21T23:07:23+08:00
+START task-il 44 2026-11-21T23:07:23+08:00
+seed=44 scenario=task-il task=1/35 loss=0.002445 AP_so_far=0.970874
+seed=44 scenario=task-il task=2/35 loss=0.000006 AP_so_far=0.958651
+seed=44 scenario=task-il task=3/35 loss=0.000002 AP_so_far=0.959868
+seed=44 scenario=task-il task=4/35 loss=0.000001 AP_so_far=0.967421
+seed=44 scenario=task-il task=5/35 loss=0.000000 AP_so_far=0.965703
+seed=44 scenario=task-il task=6/35 loss=0.000001 AP_so_far=0.971419
+seed=44 scenario=task-il task=7/35 loss=0.000000 AP_so_far=0.956662
+seed=44 scenario=task-il task=8/35 loss=0.001173 AP_so_far=0.959472
+seed=44 scenario=task-il task=9/35 loss=0.000006 AP_so_far=0.958778
+seed=44 scenario=task-il task=10/35 loss=0.000575 AP_so_far=0.960776
+seed=44 scenario=task-il task=11/35 loss=0.006985 AP_so_far=0.953568
+seed=44 scenario=task-il task=12/35 loss=0.000031 AP_so_far=0.967723
+seed=44 scenario=task-il task=13/35 loss=0.000009 AP_so_far=0.950814
+seed=44 scenario=task-il task=14/35 loss=0.000024 AP_so_far=0.962790
+seed=44 scenario=task-il task=15/35 loss=0.000049 AP_so_far=0.964096
+seed=44 scenario=task-il task=16/35 loss=0.000004 AP_so_far=0.969019
+seed=44 scenario=task-il task=17/35 loss=0.000000 AP_so_far=0.967336
+seed=44 scenario=task-il task=18/35 loss=0.000002 AP_so_far=0.967785
+seed=44 scenario=task-il task=19/35 loss=0.000009 AP_so_far=0.962998
+seed=44 scenario=task-il task=20/35 loss=0.004805 AP_so_far=0.958927
+seed=44 scenario=task-il task=21/35 loss=0.000010 AP_so_far=0.942660
+seed=44 scenario=task-il task=22/35 loss=0.000442 AP_so_far=0.912110
+seed=44 scenario=task-il task=23/35 loss=0.000001 AP_so_far=0.905578
+seed=44 scenario=task-il task=24/35 loss=0.000009 AP_so_far=0.934571
+seed=44 scenario=task-il task=25/35 loss=0.000022 AP_so_far=0.944897
+seed=44 scenario=task-il task=26/35 loss=0.000000 AP_so_far=0.941672
+seed=44 scenario=task-il task=27/35 loss=0.000251 AP_so_far=0.962105
+seed=44 scenario=task-il task=28/35 loss=0.000012 AP_so_far=0.964834
+seed=44 scenario=task-il task=29/35 loss=0.002170 AP_so_far=0.946651
+seed=44 scenario=task-il task=30/35 loss=0.000120 AP_so_far=0.946122
+seed=44 scenario=task-il task=31/35 loss=0.000003 AP_so_far=0.942776
+seed=44 scenario=task-il task=32/35 loss=0.000002 AP_so_far=0.937244
+seed=44 scenario=task-il task=33/35 loss=0.002023 AP_so_far=0.924882
+seed=44 scenario=task-il task=34/35 loss=0.000040 AP_so_far=0.938638
+seed=44 scenario=task-il task=35/35 loss=0.000955 AP_so_far=0.933069
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.9330686671393258,
+  "average_forgetting": -0.03766418905819163,
+  "final_loss": 0.0009551164694130421,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.610435009002686,
+  "peak_gpu_memory_bytes": 234112000,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END task-il 44 2026-11-21T23:07:38+08:00
+START task-il 45 2026-11-21T23:07:38+08:00
+seed=45 scenario=task-il task=1/35 loss=0.000097 AP_so_far=0.938775
+seed=45 scenario=task-il task=2/35 loss=0.000021 AP_so_far=0.973910
+seed=45 scenario=task-il task=3/35 loss=0.000002 AP_so_far=0.925854
+seed=45 scenario=task-il task=4/35 loss=0.004430 AP_so_far=0.969374
+seed=45 scenario=task-il task=5/35 loss=0.000009 AP_so_far=0.952326
+seed=45 scenario=task-il task=6/35 loss=0.005238 AP_so_far=0.934799
+seed=45 scenario=task-il task=7/35 loss=0.007365 AP_so_far=0.935077
+seed=45 scenario=task-il task=8/35 loss=0.000091 AP_so_far=0.936973
+seed=45 scenario=task-il task=9/35 loss=0.009596 AP_so_far=0.920497
+seed=45 scenario=task-il task=10/35 loss=0.005960 AP_so_far=0.932776
+seed=45 scenario=task-il task=11/35 loss=0.000003 AP_so_far=0.947325
+seed=45 scenario=task-il task=12/35 loss=0.000470 AP_so_far=0.946568
+seed=45 scenario=task-il task=13/35 loss=0.000041 AP_so_far=0.944941
+seed=45 scenario=task-il task=14/35 loss=0.000005 AP_so_far=0.943626
+seed=45 scenario=task-il task=15/35 loss=0.000009 AP_so_far=0.946009
+seed=45 scenario=task-il task=16/35 loss=0.000002 AP_so_far=0.939334
+seed=45 scenario=task-il task=17/35 loss=0.000001 AP_so_far=0.949884
+seed=45 scenario=task-il task=18/35 loss=0.000004 AP_so_far=0.947844
+seed=45 scenario=task-il task=19/35 loss=0.017044 AP_so_far=0.945159
+seed=45 scenario=task-il task=20/35 loss=0.007371 AP_so_far=0.949998
+seed=45 scenario=task-il task=21/35 loss=0.000002 AP_so_far=0.950577
+seed=45 scenario=task-il task=22/35 loss=0.000065 AP_so_far=0.945890
+seed=45 scenario=task-il task=23/35 loss=0.000001 AP_so_far=0.942281
+seed=45 scenario=task-il task=24/35 loss=0.000004 AP_so_far=0.953006
+seed=45 scenario=task-il task=25/35 loss=0.000000 AP_so_far=0.944740
+seed=45 scenario=task-il task=26/35 loss=0.004598 AP_so_far=0.952136
+seed=45 scenario=task-il task=27/35 loss=0.000003 AP_so_far=0.954660
+seed=45 scenario=task-il task=28/35 loss=0.002012 AP_so_far=0.948623
+seed=45 scenario=task-il task=29/35 loss=0.000004 AP_so_far=0.953391
+seed=45 scenario=task-il task=30/35 loss=0.000002 AP_so_far=0.945968
+seed=45 scenario=task-il task=31/35 loss=0.000008 AP_so_far=0.947739
+seed=45 scenario=task-il task=32/35 loss=0.000018 AP_so_far=0.946255
+seed=45 scenario=task-il task=33/35 loss=0.000058 AP_so_far=0.941247
+seed=45 scenario=task-il task=34/35 loss=0.000319 AP_so_far=0.946078
+seed=45 scenario=task-il task=35/35 loss=0.000008 AP_so_far=0.942017
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.94201751436506,
+  "average_forgetting": -0.028094053268432617,
+  "final_loss": 7.87045337347081e-06,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.385960340499878,
+  "peak_gpu_memory_bytes": 224508928,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END task-il 45 2026-11-21T23:07:52+08:00
+START task-il 46 2026-11-21T23:07:52+08:00
+seed=46 scenario=task-il task=1/35 loss=0.006674 AP_so_far=0.951691
+seed=46 scenario=task-il task=2/35 loss=0.000839 AP_so_far=0.938288
+seed=46 scenario=task-il task=3/35 loss=0.000001 AP_so_far=0.957334
+seed=46 scenario=task-il task=4/35 loss=0.000002 AP_so_far=0.969596
+seed=46 scenario=task-il task=5/35 loss=0.000008 AP_so_far=0.969411
+seed=46 scenario=task-il task=6/35 loss=0.004187 AP_so_far=0.966108
+seed=46 scenario=task-il task=7/35 loss=0.000032 AP_so_far=0.958210
+seed=46 scenario=task-il task=8/35 loss=0.000637 AP_so_far=0.958898
+seed=46 scenario=task-il task=9/35 loss=0.000044 AP_so_far=0.959039
+seed=46 scenario=task-il task=10/35 loss=0.000009 AP_so_far=0.954870
+seed=46 scenario=task-il task=11/35 loss=0.000005 AP_so_far=0.963183
+seed=46 scenario=task-il task=12/35 loss=0.000004 AP_so_far=0.952672
+seed=46 scenario=task-il task=13/35 loss=0.005909 AP_so_far=0.950931
+seed=46 scenario=task-il task=14/35 loss=0.007380 AP_so_far=0.945257
+seed=46 scenario=task-il task=15/35 loss=0.000433 AP_so_far=0.952569
+seed=46 scenario=task-il task=16/35 loss=0.000002 AP_so_far=0.942264
+seed=46 scenario=task-il task=17/35 loss=0.000074 AP_so_far=0.956587
+seed=46 scenario=task-il task=18/35 loss=0.000079 AP_so_far=0.956740
+seed=46 scenario=task-il task=19/35 loss=0.000010 AP_so_far=0.958359
+seed=46 scenario=task-il task=20/35 loss=0.000118 AP_so_far=0.951235
+seed=46 scenario=task-il task=21/35 loss=0.000000 AP_so_far=0.955181
+seed=46 scenario=task-il task=22/35 loss=0.000138 AP_so_far=0.957102
+seed=46 scenario=task-il task=23/35 loss=0.000001 AP_so_far=0.960218
+seed=46 scenario=task-il task=24/35 loss=0.000026 AP_so_far=0.958409
+seed=46 scenario=task-il task=25/35 loss=0.000049 AP_so_far=0.957682
+seed=46 scenario=task-il task=26/35 loss=0.000000 AP_so_far=0.958497
+seed=46 scenario=task-il task=27/35 loss=0.000002 AP_so_far=0.959266
+seed=46 scenario=task-il task=28/35 loss=0.000006 AP_so_far=0.955856
+seed=46 scenario=task-il task=29/35 loss=0.000002 AP_so_far=0.954177
+seed=46 scenario=task-il task=30/35 loss=0.001567 AP_so_far=0.951562
+seed=46 scenario=task-il task=31/35 loss=0.000004 AP_so_far=0.952253
+seed=46 scenario=task-il task=32/35 loss=0.000012 AP_so_far=0.956464
+seed=46 scenario=task-il task=33/35 loss=0.000008 AP_so_far=0.952540
+seed=46 scenario=task-il task=34/35 loss=0.000002 AP_so_far=0.958739
+seed=46 scenario=task-il task=35/35 loss=0.000007 AP_so_far=0.955340
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.9553396122796195,
+  "average_forgetting": -0.012965484577066758,
+  "final_loss": 6.563268016179791e-06,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.338423252105713,
+  "peak_gpu_memory_bytes": 200463360,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}
+END task-il 46 2026-11-21T23:08:06+08:00
+{'model': 'GAE', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.2482331499297704, 'AP_std': 0.027855390732699308, 'AF_mean': -0.1163734615123009, 'AF_std': 0.03935830586998933}
+{'model': 'GAE', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.9181355455943516, 'AP_std': 0.008143922514798764, 'AF_mean': 0.020138391677071064, 'AF_std': 0.00526447423627128}
+{'model': 'Replay', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.57699147206332, 'AP_std': 0.03802864004651504, 'AF_mean': 0.039694711423533806, 'AF_std': 0.060701291168295646}
+{'model': 'Replay', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.955122252532414, 'AP_std': 0.010206329038555484, 'AF_mean': 0.051384804178686704, 'AF_std': 0.015128241277627378}
+{'model': 'SAOT', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.2023974709957838, 'AP_std': 0.011191860970975472, 'AF_mean': -0.12435418239192052, 'AF_std': 0.019488893905727556}
+{'model': 'SAOT', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.8634377796309335, 'AP_std': 0.0036979544084513637, 'AF_mean': 0.004266749760683845, 'AF_std': 0.0028597143233995235}
+{'model': 'Supervised_GCN', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.02777523816696235, 'AP_std': 0.0012652469115044397, 'AF_mean': -0.9730387951411745, 'AF_std': 0.005803452278106004}
+{'model': 'Supervised_GCN', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.936920577117375, 'AP_std': 0.01359761901987393, 'AF_mean': -0.0344869382241193, 'AF_std': 0.014644126557331147}
+GCN_FORMAL_VERIFICATION_OK
+Tables: /root/saot-continual-graph-learning/results/tables/comparison_with_supervised_gcn_summary.csv
+ALL_GCN_RUNS_COMPLETED 2026-11-21T23:08:07+08:00

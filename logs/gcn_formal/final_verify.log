@@ -1,0 +1,10 @@
+{'model': 'GAE', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.2482331499297704, 'AP_std': 0.027855390732699308, 'AF_mean': -0.1163734615123009, 'AF_std': 0.03935830586998933}
+{'model': 'GAE', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.9181355455943516, 'AP_std': 0.008143922514798764, 'AF_mean': 0.020138391677071064, 'AF_std': 0.00526447423627128}
+{'model': 'Replay', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.57699147206332, 'AP_std': 0.03802864004651504, 'AF_mean': 0.039694711423533806, 'AF_std': 0.060701291168295646}
+{'model': 'Replay', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.955122252532414, 'AP_std': 0.010206329038555484, 'AF_mean': 0.051384804178686704, 'AF_std': 0.015128241277627378}
+{'model': 'SAOT', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.2023974709957838, 'AP_std': 0.011191860970975472, 'AF_mean': -0.12435418239192052, 'AF_std': 0.019488893905727556}
+{'model': 'SAOT', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.8634377796309335, 'AP_std': 0.0036979544084513637, 'AF_mean': 0.004266749760683845, 'AF_std': 0.0028597143233995235}
+{'model': 'Supervised_GCN', 'scenario': 'class-il', 'n_seeds': 5, 'AP_mean': 0.02777523816696235, 'AP_std': 0.0012652469115044397, 'AF_mean': -0.9730387951411745, 'AF_std': 0.005803452278106004}
+{'model': 'Supervised_GCN', 'scenario': 'task-il', 'n_seeds': 5, 'AP_mean': 0.936920577117375, 'AP_std': 0.01359761901987393, 'AF_mean': -0.0344869382241193, 'AF_std': 0.014644126557331147}
+GCN_FORMAL_VERIFICATION_OK
+Tables: /root/saot-continual-graph-learning/results/tables/comparison_with_supervised_gcn_summary.csv

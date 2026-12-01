@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_static_ssl.py", line 61, in run
+    import metis
+  File "/root/miniconda3/lib/python3.12/site-packages/metis.py", line 438, in <module>
+    raise RuntimeError('Could not locate METIS dll. Please set the METIS_DLL environment variable to its full path.')
+RuntimeError: Could not locate METIS dll. Please set the METIS_DLL environment variable to its full path.

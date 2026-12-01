@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "scenario": "task-il",
+  "epochs": 100,
+  "hidden_dim": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "dropout": 0.0,
+  "max_grad_norm": 5.0,
+  "device": "cuda",
+  "output_root": "results/formal_gcn",
+  "smoke_test": false,
+  "max_tasks": 0
+}

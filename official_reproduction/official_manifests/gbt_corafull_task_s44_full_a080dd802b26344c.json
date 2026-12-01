@@ -1,0 +1,17 @@
+{
+  "method": "gbt",
+  "dataset": "corafull",
+  "scenario": "task",
+  "seed": 44,
+  "epochs": 300,
+  "probe_epochs": 2000,
+  "lr": 0.001,
+  "alpha": 0.5,
+  "beta": 0.6,
+  "sigma": 0.5,
+  "variant": "full",
+  "buffer": 200,
+  "ot_points": 1024,
+  "node_cap": 0,
+  "source_protocol": "adapted_upstream_clean_evaluation"
+}

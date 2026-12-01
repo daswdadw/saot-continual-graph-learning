@@ -1,0 +1,3 @@
+STAGE_DONE taco 1 2 AP 0.5
+STAGE_DONE taco 2 2 AP 0.1875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/02550c15e0189474/taco_class_full_B8 0.1875 -0.5

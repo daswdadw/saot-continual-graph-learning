@@ -1,0 +1,3 @@
+STAGE_DONE joint 1 2 AP 0.9375
+STAGE_DONE joint 2 2 AP 0.96875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/b9037977ad893f0f/joint_class_full_B8 0.96875 0.0625

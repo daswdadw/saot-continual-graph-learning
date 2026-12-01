@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_condensation.py", line 48, in run
+    condensed=algorithm.memorize(graph,algorithm.budgets[stage]).to('cpu')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/CaT-CGL/methods/cgm.py", line 43, in memorize
+    replayed_graph = self._condense(task, feat_cond, labels_cond, budgets)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/CaT-CGL/methods/cgm.py", line 81, in _condense
+    emb_real = encoder.encode(task.x.to(self.device), task.adj_t.to(self.device))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/CaT-CGL/backbones/encoder.py", line 58, in encode
+    x = self.layers[0].propagate(adj_t, x=x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: propagate() missing 1 required positional argument: 'edge_weight'

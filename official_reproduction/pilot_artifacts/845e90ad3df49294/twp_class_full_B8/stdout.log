@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_cglb.py", line 37, in run
+    dgl_compat()
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/common.py", line 39, in dgl_compat
+    import dgl
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/__init__.py", line 14, in <module>
+    from .backend import backend_name, load_backend  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/backend/__init__.py", line 122, in <module>
+    load_backend(get_preferred_backend())
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/backend/__init__.py", line 51, in load_backend
+    from .._ffi.base import load_tensor_adapter  # imports DGL C library
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/_ffi/base.py", line 50, in <module>
+    _LIB, _LIB_NAME, _DIR_NAME = _load_lib()
+                                 ^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/_ffi/base.py", line 39, in _load_lib
+    lib = ctypes.CDLL(lib_path[0])
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/ctypes/__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: /root/miniconda3/bin/../lib/libstdc++.so.6: version `GLIBCXX_3.4.30' not found (required by /root/miniconda3/lib/python3.12/site-packages/dgl/libdgl.so)

@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.12/site-packages/scipy/__init__.py", line 140, in __getattr__
+    return globals()[name]
+           ~~~~~~~~~^^^^^^
+KeyError: 'newaxis'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_taco.py", line 56, in run
+    C,coarse,_,_=coarsen(pygsp_graph,pygsp_graph,replay_nodes,h,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/TACO/src/coarsening_utils.py", line 117, in coarsen
+    Wc = graph_utils.zero_diag(coarsen_matrix(G.W, iC))  # coarsen and remove self-loops
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/TACO/src/graph_utils.py", line 84, in zero_diag
+    return A - sp.sparse.dia_matrix((A.diagonal()[sp.newaxis, :], [0]), shape=(A.shape[0], A.shape[1]))
+                                                  ^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/scipy/__init__.py", line 142, in __getattr__
+    raise AttributeError(
+AttributeError: Module 'scipy' has no attribute 'newaxis'

@@ -1,0 +1,15 @@
+{
+  "model": "replay",
+  "seed": 42,
+  "scenario": "class-il",
+  "epochs": 2,
+  "hidden_dim": 128,
+  "embedding_dim": 64,
+  "learning_rate": 0.001,
+  "probe_epochs": 10,
+  "probe_learning_rate": 0.03,
+  "replay_budget": 200,
+  "device": "cpu",
+  "smoke_test": true,
+  "output_root": "results/real_baselines_smoke"
+}

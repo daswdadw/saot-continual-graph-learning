@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "tasks": 4,
+  "model": "replay",
+  "final_loss": 2.0510497093200684,
+  "average_performance": 0.20833333395421505,
+  "average_forgetting": 0.06944444278875987,
+  "smoke_test": true
+}

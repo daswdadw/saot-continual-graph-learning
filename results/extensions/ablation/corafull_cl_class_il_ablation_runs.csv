@@ -1,0 +1,4 @@
+dataset,scenario,variant,seed,AP,AF,run_dir
+CoraFull-CL,class-il,SAOT (ours),42,0.19015270546078683,-0.12084878529148067,results/extensions/ablation/saot_ours/seed_42
+CoraFull-CL,class-il,w/o Optimal Transport,42,0.18912413524729865,-0.11761862959931879,results/extensions/ablation/w_o_optimal_transport/seed_42
+CoraFull-CL,class-il,w/o Cross-task Distillation,42,0.19152422387685095,-0.12160987270009868,results/extensions/ablation/w_o_cross_task_distillation/seed_42

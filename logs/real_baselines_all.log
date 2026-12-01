@@ -1,0 +1,241 @@
+nohup: ignoring input
+START gae class-il 42
+{
+  "model": "gae",
+  "scenario": "class-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.22735667369727577,
+  "average_forgetting": -0.15979368231423638,
+  "final_loss": 0.8884477019309998,
+  "smoke_test": false
+}
+END gae class-il 42
+START gae class-il 43
+{
+  "model": "gae",
+  "scenario": "class-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.2577329143881798,
+  "average_forgetting": -0.09314255662919844,
+  "final_loss": 0.8220702409744263,
+  "smoke_test": false
+}
+END gae class-il 43
+START gae class-il 44
+{
+  "model": "gae",
+  "scenario": "class-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.21230344735085965,
+  "average_forgetting": -0.14401922616011956,
+  "final_loss": 1.010083556175232,
+  "smoke_test": false
+}
+END gae class-il 44
+START gae class-il 45
+{
+  "model": "gae",
+  "scenario": "class-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.26272867071841444,
+  "average_forgetting": -0.12297582193551694,
+  "final_loss": 0.8866664171218872,
+  "smoke_test": false
+}
+END gae class-il 45
+START gae class-il 46
+{
+  "model": "gae",
+  "scenario": "class-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.2810440434941224,
+  "average_forgetting": -0.06193602052243317,
+  "final_loss": 0.8454946875572205,
+  "smoke_test": false
+}
+END gae class-il 46
+START gae task-il 42
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9311040333339147,
+  "average_forgetting": 0.017230375724680284,
+  "final_loss": 0.8884477019309998,
+  "smoke_test": false
+}
+END gae task-il 42
+START gae task-il 43
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.918945951121194,
+  "average_forgetting": 0.013342950273962581,
+  "final_loss": 0.8220702409744263,
+  "smoke_test": false
+}
+END gae task-il 43
+START gae task-il 44
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.9113495554242815,
+  "average_forgetting": 0.02739302025121801,
+  "final_loss": 1.010083556175232,
+  "smoke_test": false
+}
+END gae task-il 44
+START gae task-il 45
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.9182415553501674,
+  "average_forgetting": 0.02081683979314916,
+  "final_loss": 0.8866664171218872,
+  "smoke_test": false
+}
+END gae task-il 45
+START gae task-il 46
+{
+  "model": "gae",
+  "scenario": "task-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.9110366327422006,
+  "average_forgetting": 0.021908772342345294,
+  "final_loss": 0.8454946875572205,
+  "smoke_test": false
+}
+END gae task-il 46
+START replay class-il 42
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.5891851555023875,
+  "average_forgetting": -0.010148543974055964,
+  "final_loss": 1.9955682754516602,
+  "smoke_test": false
+}
+END replay class-il 42
+START replay class-il 43
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.5667162133646862,
+  "average_forgetting": 0.06751864797928754,
+  "final_loss": 2.102848768234253,
+  "smoke_test": false
+}
+END replay class-il 43
+START replay class-il 44
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.516262823343277,
+  "average_forgetting": -0.008981606977827409,
+  "final_loss": 1.8313945531845093,
+  "smoke_test": false
+}
+END replay class-il 44
+START replay class-il 45
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.5988748488681657,
+  "average_forgetting": 0.017545813146759483,
+  "final_loss": 1.4773045778274536,
+  "smoke_test": false
+}
+END replay class-il 45
+START replay class-il 46
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.6139183192380837,
+  "average_forgetting": 0.13253924694350538,
+  "final_loss": 1.8327261209487915,
+  "smoke_test": false
+}
+END replay class-il 46
+START replay task-il 42
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9617881451334273,
+  "average_forgetting": 0.06216527083340813,
+  "final_loss": 1.9955682754516602,
+  "smoke_test": false
+}
+END replay task-il 42
+START replay task-il 43
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 43,
+  "tasks": 35,
+  "average_performance": 0.9617056999887739,
+  "average_forgetting": 0.053685219848857206,
+  "final_loss": 2.102848768234253,
+  "smoke_test": false
+}
+END replay task-il 43
+START replay task-il 44
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 44,
+  "tasks": 35,
+  "average_performance": 0.9373755676405771,
+  "average_forgetting": 0.029553364304935232,
+  "final_loss": 1.8313945531845093,
+  "smoke_test": false
+}
+END replay task-il 44
+START replay task-il 45
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.9587570752416338,
+  "average_forgetting": 0.04394808762213763,
+  "final_loss": 1.4773045778274536,
+  "smoke_test": false
+}
+END replay task-il 45
+START replay task-il 46
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 46,
+  "tasks": 35,
+  "average_performance": 0.9559847746576582,
+  "average_forgetting": 0.06757207828409531,
+  "final_loss": 1.8327261209487915,
+  "smoke_test": false
+}
+END replay task-il 46

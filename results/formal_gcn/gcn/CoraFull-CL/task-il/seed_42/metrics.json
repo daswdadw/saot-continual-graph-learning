@@ -1,0 +1,18 @@
+{
+  "model": "supervised_gcn",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9362035461834499,
+  "average_forgetting": -0.04251364224097308,
+  "final_loss": 1.45699559084278e-07,
+  "smoke_test": false,
+  "incomplete_run": false,
+  "evaluation": "direct supervised head; class-IL uses seen classes; task-IL uses task classes",
+  "AF_definition": "mean(final_accuracy[j] - diagonal_accuracy[j]); higher is better",
+  "elapsed_seconds": 12.23737120628357,
+  "peak_gpu_memory_bytes": 201903104,
+  "torch_version": "2.8.0+cu128",
+  "replay": false,
+  "objective": "supervised cross entropy on current task labels"
+}

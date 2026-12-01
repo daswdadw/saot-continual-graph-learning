@@ -1,0 +1,35 @@
+/root/saot-continual-graph-learning/official_reproduction/SAOT/geomloss/samples_loss.py:47: SyntaxWarning: invalid escape sequence '\i'
+  """Creates a criterion that computes distances between sampled measures on a vector space.
+/root/saot-continual-graph-learning/official_reproduction/SAOT/geomloss/kernel_samples.py:1: SyntaxWarning: invalid escape sequence '\s'
+  """Implements kernel ("gaussian", "laplacian", "energy") norms between sampled measures.
+/root/saot-continual-graph-learning/official_reproduction/SAOT/aug/augmentors/functional.py:67: SyntaxWarning: invalid escape sequence '\l'
+  """
+/root/saot-continual-graph-learning/official_reproduction/SAOT/aug/augmentors/edge_removing.py:14: UserWarning: 'dropout_adj' is deprecated, use 'dropout_edge' instead
+  edge_index, edge_weights = dropout_adj(edge_index, edge_attr=edge_weights, p=self.pe)
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_saot.py", line 113, in run
+    teachers=[copy.deepcopy(life.encoder1).eval(),copy.deepcopy(life.encoder2).eval()]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/copy.py", line 162, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/copy.py", line 259, in _reconstruct
+    state = deepcopy(state, memo)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/copy.py", line 136, in deepcopy
+    y = copier(x, memo)
+        ^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/copy.py", line 221, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/copy.py", line 143, in deepcopy
+    y = copier(memo)
+        ^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/_tensor.py", line 136, in __deepcopy__
+    raise RuntimeError(
+RuntimeError: Only Tensors created explicitly by the user (graph leaves) support the deepcopy protocol at the moment.  If you were attempting to deepcopy a module, this may be because of a torch.nn.utils.weight_norm usage, see https://github.com/pytorch/pytorch/pull/103001

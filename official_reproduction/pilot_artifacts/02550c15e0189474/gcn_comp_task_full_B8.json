@@ -1,0 +1,18 @@
+{
+  "method": "gcn_comp",
+  "dataset": "corafull",
+  "scenario": "task",
+  "seed": 42,
+  "epochs": 3,
+  "probe_epochs": 5,
+  "lr": 0.001,
+  "alpha": 0.5,
+  "beta": 0.6,
+  "sigma": 0.5,
+  "variant": "full",
+  "buffer": 8,
+  "ot_points": 32,
+  "node_cap": 0,
+  "condense_steps": 2,
+  "source_protocol": "synthetic_integration_pilot"
+}

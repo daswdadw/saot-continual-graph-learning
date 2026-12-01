@@ -1,0 +1,23 @@
+/root/saot-continual-graph-learning/official_reproduction/SAOT/aug/augmentors/edge_removing.py:14: UserWarning: 'dropout_adj' is deprecated, use 'dropout_edge' instead
+  edge_index, edge_weights = dropout_adj(edge_index, edge_attr=edge_weights, p=self.pe)
+STAGE_DONE saot 1 2 AP 1.0
+Traceback (most recent call last):
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 31, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_one.py", line 28, in main
+    run(c,args.root,args.output)
+  File "/root/saot-continual-graph-learning/official_reproduction/adapters/run_saot.py", line 70, in run
+    graph=dgl.batch(graphs)
+          ^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/batch.py", line 217, in batch
+    ret_feat = _batch_feat_dicts(
+               ^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/batch.py", line 247, in _batch_feat_dicts
+    utils.check_all_same_schema(schemas, feat_dict_name)
+  File "/root/miniconda3/lib/python3.12/site-packages/dgl/utils/checks.py", line 207, in check_all_same_schema
+    raise DGLError(
+dgl._ffi.base.DGLError: Expect all graphs to have the same schema on edges[('_N', '_E', '_N')].data, but graph 1 got
+	{'_ID': Scheme(shape=(), dtype=torch.int64)}
+which is different from
+	{}.

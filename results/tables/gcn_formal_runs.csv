@@ -1,0 +1,11 @@
+model,scenario,seed,AP,AF,source,protocol
+Supervised_GCN,class-il,42,0.02873563218329634,-0.9820835681851295,results/formal_gcn/gcn/CoraFull-CL/class-il/seed_42,supervised_direct_head
+Supervised_GCN,class-il,43,0.025595239230564663,-0.9752733251627754,results/formal_gcn/gcn/CoraFull-CL/class-il/seed_43,supervised_direct_head
+Supervised_GCN,class-il,44,0.028037382875170026,-0.9695371564696816,results/formal_gcn/gcn/CoraFull-CL/class-il/seed_44,supervised_direct_head
+Supervised_GCN,class-il,45,0.02857142857142857,-0.9707949073875651,results/formal_gcn/gcn/CoraFull-CL/class-il/seed_45,supervised_direct_head
+Supervised_GCN,class-il,46,0.027936507974352154,-0.9675050185007208,results/formal_gcn/gcn/CoraFull-CL/class-il/seed_46,supervised_direct_head
+Supervised_GCN,task-il,42,0.9362035461834499,-0.04251364224097308,results/formal_gcn/gcn/CoraFull-CL/task-il/seed_42,supervised_direct_head
+Supervised_GCN,task-il,43,0.9179735456194197,-0.0511973219759324,results/formal_gcn/gcn/CoraFull-CL/task-il/seed_43,supervised_direct_head
+Supervised_GCN,task-il,44,0.9330686671393258,-0.03766418905819163,results/formal_gcn/gcn/CoraFull-CL/task-il/seed_44,supervised_direct_head
+Supervised_GCN,task-il,45,0.94201751436506,-0.028094053268432617,results/formal_gcn/gcn/CoraFull-CL/task-il/seed_45,supervised_direct_head
+Supervised_GCN,task-il,46,0.9553396122796195,-0.012965484577066758,results/formal_gcn/gcn/CoraFull-CL/task-il/seed_46,supervised_direct_head

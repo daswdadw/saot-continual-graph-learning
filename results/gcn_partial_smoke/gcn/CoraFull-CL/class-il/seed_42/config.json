@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "scenario": "class-il",
+  "epochs": 1,
+  "hidden_dim": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "dropout": 0.0,
+  "max_grad_norm": 5.0,
+  "device": "cuda",
+  "output_root": "results/gcn_partial_smoke",
+  "smoke_test": false,
+  "max_tasks": 2
+}

@@ -26,3 +26,13 @@ def save_performance_matrix(matrix: np.ndarray, path: str | Path) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     np.savetxt(path, np.asarray(matrix, dtype=float), delimiter=",", fmt="%.8f")
+
+def performance_matrix(predictions, labels, num_tasks):
+    import torch
+    matrix = torch.zeros(num_tasks, num_tasks)
+    for i in range(num_tasks):
+        for j in range(i + 1):
+            matrix[i, j] = float(
+                (predictions[i][j] == labels[j]).float().mean()
+            )
+    return matrix

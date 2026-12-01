@@ -1,0 +1,5 @@
+/root/saot-continual-graph-learning/official_reproduction/SAOT/aug/augmentors/edge_removing.py:14: UserWarning: 'dropout_adj' is deprecated, use 'dropout_edge' instead
+  edge_index, edge_weights = dropout_adj(edge_index, edge_attr=edge_weights, p=self.pe)
+STAGE_DONE saot 1 2 AP 1.0
+STAGE_DONE saot 2 2 AP 0.96875
+RUN_COMPLETE /root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_no_ot_B8 0.96875 0.0

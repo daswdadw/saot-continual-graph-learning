@@ -1,0 +1,10 @@
+{
+  "model": "replay",
+  "scenario": "task-il",
+  "seed": 42,
+  "tasks": 35,
+  "average_performance": 0.9617881451334273,
+  "average_forgetting": 0.06216527083340813,
+  "final_loss": 1.9955682754516602,
+  "smoke_test": false
+}

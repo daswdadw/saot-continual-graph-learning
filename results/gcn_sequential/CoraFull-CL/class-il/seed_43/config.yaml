@@ -1,0 +1,8 @@
+dataset: CoraFull-CL
+seed: 43
+model: gcn_sequential_numpy_validation
+hidden_dim: 32
+epochs_per_task: 8
+learning_rate: 0.08
+task_split_sha256: fa98dbf2d8617855b06db3831a4869287dc4a0ebd436d62208da2911c77a44fb
+scenario: class-il

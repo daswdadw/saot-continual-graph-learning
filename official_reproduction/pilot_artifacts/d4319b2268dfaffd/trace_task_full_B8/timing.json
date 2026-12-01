@@ -1,0 +1,36 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 1.7387324429582804,
+    "evaluation_seconds": 0.10774924303404987,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 10
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 0.505752552067861,
+    "evaluation_seconds": 0.017498387023806572,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 20
+    }
+  }
+]

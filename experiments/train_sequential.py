@@ -124,7 +124,9 @@ def _disjoint_union(parts: List[Dict[str, Tensor]]) -> Tuple[Tensor, Tensor]:
     xs, edges, offset = [], [], 0
     for part in parts:
         x = part["x"]
-        edge = part.get("edge_index", _as_edge_index(part["adjacency"]))
+        edge = part.get("edge_index")
+        if edge is None:
+            edge = _as_edge_index(part["adjacency"])
         xs.append(x)
         edges.append(edge + offset)
         offset += x.shape[0]
@@ -142,7 +144,7 @@ def _sample_graph(x: Tensor, edge_index: Tensor, budget: int, seed: int) -> Tupl
         nodes = torch.randperm(x.shape[0], generator=cpu_generator)[:budget].to(x.device)
         nodes, _ = torch.sort(nodes)
     mapping = torch.full((x.shape[0],), -1, dtype=torch.long, device=x.device)
-    mapping[nodes] = torch.arange(nodes.numel())
+    mapping[nodes] = torch.arange(nodes.numel(), device=x.device)
     keep = (mapping[edge_index[0]] >= 0) & (mapping[edge_index[1]] >= 0)
     return x[nodes], mapping[edge_index[:, keep]], nodes
 
@@ -186,6 +188,8 @@ def run(config: Dict, seed: int, smoke_test: bool = False, no_distillation: bool
     performance = np.full((len(tasks), len(tasks)), np.nan, dtype=float)
     centroids: Dict[int, Tensor] = {}
     rows: List[Dict] = []
+    prototype_dir = Path(config.get("output_root", "results")) / "prototypes" / f"seed_{seed}"
+    prototype_dir.mkdir(parents=True, exist_ok=True)
     epochs = int(config.get("epochs", 2 if smoke_test else 100))
     alpha, beta = float(config.get("alpha", 1.0)), float(config.get("beta", 0.6))
     sigma, epsilon = float(config.get("sigma", 0.5)), float(config.get("ot_epsilon", 0.05))
@@ -221,6 +225,14 @@ def run(config: Dict, seed: int, smoke_test: bool = False, no_distillation: bool
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
             optimizer.step()
+        # Save authentic post-task encoder embeddings for adaptive-beta analysis.
+        model.eval()
+        with torch.no_grad():
+            task_features = model(task["x"], edge_index=edge_index, sparse=True).detach().cpu().numpy()
+        model.train()
+        task_labels = task.get("y")
+        if task_labels is not None:
+            np.savez(prototype_dir / f"task_{task_id:02d}.npz", features=task_features, labels=task_labels.detach().cpu().numpy())
             rows.append({"task": task_id, "epoch": epoch, "loss": float(loss.detach()), "l_mat": float(l_mat.detach()), "l_str": float(l_str.detach()), "l_skd": float(l_skd.detach())})
         teacher_state = model.snapshot_teacher()
         replay.add(task_id, x, edge_index, task.get("y"), task.get("eval_mask"))

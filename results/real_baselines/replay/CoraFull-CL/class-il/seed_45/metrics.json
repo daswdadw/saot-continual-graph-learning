@@ -1,0 +1,10 @@
+{
+  "model": "replay",
+  "scenario": "class-il",
+  "seed": 45,
+  "tasks": 35,
+  "average_performance": 0.5988748488681657,
+  "average_forgetting": 0.017545813146759483,
+  "final_loss": 1.4773045778274536,
+  "smoke_test": false
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 2.2994248720351607,
+    "evaluation_seconds": 0.00410425802692771,
+    "detail": {
+      "memory_nodes": 4,
+      "condensation": {
+        "n_encoders": 2,
+        "feat_lr": 0.001,
+        "hid_dim": 4096,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 0.06315228901803493,
+    "evaluation_seconds": 0.006775127956643701,
+    "detail": {
+      "memory_nodes": 8,
+      "condensation": {
+        "n_encoders": 2,
+        "feat_lr": 0.001,
+        "hid_dim": 4096,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  }
+]

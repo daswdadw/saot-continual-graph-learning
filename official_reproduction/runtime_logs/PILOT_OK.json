@@ -1,0 +1,237 @@
+{
+  "source_sha256": "d4319b2268dfaffd0e813516dd4ac463b117c7c18bc173a9813b0564f8e4d656",
+  "passed": [
+    {
+      "method": "joint",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/joint_class_full_B8"
+    },
+    {
+      "method": "joint",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/joint_task_full_B8"
+    },
+    {
+      "method": "twp",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/twp_class_full_B8"
+    },
+    {
+      "method": "twp",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/twp_task_full_B8"
+    },
+    {
+      "method": "ergnn",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/ergnn_class_full_B8"
+    },
+    {
+      "method": "ergnn",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/ergnn_task_full_B8"
+    },
+    {
+      "method": "cat",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/cat_class_full_B8"
+    },
+    {
+      "method": "cat",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/cat_task_full_B8"
+    },
+    {
+      "method": "taco",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/taco_class_full_B8"
+    },
+    {
+      "method": "taco",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/taco_task_full_B8"
+    },
+    {
+      "method": "puma",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/puma_class_full_B8"
+    },
+    {
+      "method": "puma",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/puma_task_full_B8"
+    },
+    {
+      "method": "gae",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gae_class_full_B8"
+    },
+    {
+      "method": "gae",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gae_task_full_B8"
+    },
+    {
+      "method": "dgi",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/dgi_class_full_B8"
+    },
+    {
+      "method": "dgi",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/dgi_task_full_B8"
+    },
+    {
+      "method": "gbt",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gbt_class_full_B8"
+    },
+    {
+      "method": "gbt",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gbt_task_full_B8"
+    },
+    {
+      "method": "gcn_clu",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_clu_class_full_B8"
+    },
+    {
+      "method": "gcn_clu",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_clu_task_full_B8"
+    },
+    {
+      "method": "gcn_par",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_par_class_full_B8"
+    },
+    {
+      "method": "gcn_par",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_par_task_full_B8"
+    },
+    {
+      "method": "gcn_comp",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_comp_class_full_B8"
+    },
+    {
+      "method": "gcn_comp",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/gcn_comp_task_full_B8"
+    },
+    {
+      "method": "trace",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/trace_class_full_B8"
+    },
+    {
+      "method": "trace",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/trace_task_full_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_full_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "task",
+      "variant": "full",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_task_full_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "cosine",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_cosine_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "mse",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_mse_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "no_ot",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_no_ot_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "no_distill",
+      "buffer": 8,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_no_distill_B8"
+    },
+    {
+      "method": "saot",
+      "scenario": "class",
+      "variant": "full",
+      "buffer": 0,
+      "output": "/root/saot-continual-graph-learning/official_reproduction/pilot_artifacts/d4319b2268dfaffd/saot_class_full_B0"
+    }
+  ],
+  "claim": "integration execution only; no numerical reproduction claim"
+}

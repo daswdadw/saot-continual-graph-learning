@@ -1,0 +1,387 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 1.5249628599267453,
+    "evaluation_seconds": 1.7712458020541817,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 1.146383998915553,
+    "evaluation_seconds": 1.365369688021019,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 0.7693049339577556,
+    "evaluation_seconds": 1.0256833039456978,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 1.1129807729739696,
+    "evaluation_seconds": 1.0368472270201892,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 0.8524354080436751,
+    "evaluation_seconds": 1.0740609210915864,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 0.7482262430712581,
+    "evaluation_seconds": 1.071206332067959,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 0.8773635351099074,
+    "evaluation_seconds": 1.1386236600810662,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 0.8591120640048757,
+    "evaluation_seconds": 1.3473856720374897,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 0.7867731159785762,
+    "evaluation_seconds": 1.298602897906676,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 0.9032989359693602,
+    "evaluation_seconds": 1.283575247041881,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 0.9913237900473177,
+    "evaluation_seconds": 1.3048089400399476,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 0.9757454440696165,
+    "evaluation_seconds": 1.3636150689562783,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 0.9985933098942041,
+    "evaluation_seconds": 1.502511641010642,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 1.3964743899414316,
+    "evaluation_seconds": 1.3182226130738854,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 1.01552638807334,
+    "evaluation_seconds": 1.7591587610077113,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 1.1810879489639774,
+    "evaluation_seconds": 2.083988014026545,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 1.373269333038479,
+    "evaluation_seconds": 1.5985414430033416,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 0.8927154359407723,
+    "evaluation_seconds": 1.4648313410580158,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 0.9644823929993436,
+    "evaluation_seconds": 1.7251608519582078,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 1.0030116790439934,
+    "evaluation_seconds": 1.5338346679927781,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 0.9340831859735772,
+    "evaluation_seconds": 1.724766954081133,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 0.8906743309926242,
+    "evaluation_seconds": 1.5541464769048616,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 0.8234407920390368,
+    "evaluation_seconds": 1.346688725054264,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 0.6443082520272583,
+    "evaluation_seconds": 1.4370788149535656,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 0.9423972308868542,
+    "evaluation_seconds": 1.468285284936428,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 0.8891179610509425,
+    "evaluation_seconds": 1.4202305249636993,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 1.0675755519187078,
+    "evaluation_seconds": 1.4689639139687642,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 0.8133194190450013,
+    "evaluation_seconds": 1.4633910519769415,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 1.0968339799437672,
+    "evaluation_seconds": 1.4993561359588057,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 1.1081958330469206,
+    "evaluation_seconds": 2.1528429710306227,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 0.7666155140614137,
+    "evaluation_seconds": 1.475277817924507,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 0.7480557269882411,
+    "evaluation_seconds": 1.6201192180160433,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 0.6967326729791239,
+    "evaluation_seconds": 1.5473196420352906,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 0.6349773190449923,
+    "evaluation_seconds": 1.510803680983372,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 0.5916828740155324,
+    "evaluation_seconds": 1.4987234559375793,
+    "detail": {
+      "adaptation": "sequential shared tasks; no replay; frozen clean probe",
+      "objective_source": "original DGI/G-BT/SS-GCN source; GAE weighted BCE PyTorch port",
+      "ssgcn_label_policy": "no true-label representation loss; unsupervised KMeans IDs",
+      "node_cap": 0
+    }
+  }
+]

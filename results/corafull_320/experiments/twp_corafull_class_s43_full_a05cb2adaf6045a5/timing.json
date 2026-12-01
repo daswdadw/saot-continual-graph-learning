@@ -1,0 +1,212 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 3.2802475029602647,
+    "evaluation_seconds": 0.03627345198765397,
+    "detail": {}
+  },
+  {
+    "task": 1,
+    "training_seconds": 1.5172644910635427,
+    "evaluation_seconds": 0.0234437600011006,
+    "detail": {}
+  },
+  {
+    "task": 2,
+    "training_seconds": 1.635610036086291,
+    "evaluation_seconds": 0.02248703606892377,
+    "detail": {}
+  },
+  {
+    "task": 3,
+    "training_seconds": 1.8234637510031462,
+    "evaluation_seconds": 0.052068043034523726,
+    "detail": {}
+  },
+  {
+    "task": 4,
+    "training_seconds": 1.8459156940225512,
+    "evaluation_seconds": 0.057664338033646345,
+    "detail": {}
+  },
+  {
+    "task": 5,
+    "training_seconds": 1.9946119859814644,
+    "evaluation_seconds": 0.060933892033062875,
+    "detail": {}
+  },
+  {
+    "task": 6,
+    "training_seconds": 2.0884003590326756,
+    "evaluation_seconds": 0.07578744203783572,
+    "detail": {}
+  },
+  {
+    "task": 7,
+    "training_seconds": 2.2084209179738536,
+    "evaluation_seconds": 0.08033219201024622,
+    "detail": {}
+  },
+  {
+    "task": 8,
+    "training_seconds": 2.334201991907321,
+    "evaluation_seconds": 0.1091719550313428,
+    "detail": {}
+  },
+  {
+    "task": 9,
+    "training_seconds": 2.4827179590938613,
+    "evaluation_seconds": 0.10648322897031903,
+    "detail": {}
+  },
+  {
+    "task": 10,
+    "training_seconds": 2.579678013920784,
+    "evaluation_seconds": 0.1080835290485993,
+    "detail": {}
+  },
+  {
+    "task": 11,
+    "training_seconds": 2.741114913020283,
+    "evaluation_seconds": 0.11577889404725283,
+    "detail": {}
+  },
+  {
+    "task": 12,
+    "training_seconds": 2.858162983087823,
+    "evaluation_seconds": 0.15102739399299026,
+    "detail": {}
+  },
+  {
+    "task": 13,
+    "training_seconds": 3.026065460056998,
+    "evaluation_seconds": 0.14721976697910577,
+    "detail": {}
+  },
+  {
+    "task": 14,
+    "training_seconds": 3.2267187599791214,
+    "evaluation_seconds": 0.14671454497147352,
+    "detail": {}
+  },
+  {
+    "task": 15,
+    "training_seconds": 3.515472669969313,
+    "evaluation_seconds": 0.16250470897648484,
+    "detail": {}
+  },
+  {
+    "task": 16,
+    "training_seconds": 3.583114812965505,
+    "evaluation_seconds": 0.18524090002756566,
+    "detail": {}
+  },
+  {
+    "task": 17,
+    "training_seconds": 3.7591813720064238,
+    "evaluation_seconds": 0.19735452393069863,
+    "detail": {}
+  },
+  {
+    "task": 18,
+    "training_seconds": 3.963990297052078,
+    "evaluation_seconds": 0.19990772905293852,
+    "detail": {}
+  },
+  {
+    "task": 19,
+    "training_seconds": 3.9849561699666083,
+    "evaluation_seconds": 0.2012166859349236,
+    "detail": {}
+  },
+  {
+    "task": 20,
+    "training_seconds": 4.064109534956515,
+    "evaluation_seconds": 0.22866628295741975,
+    "detail": {}
+  },
+  {
+    "task": 21,
+    "training_seconds": 4.161598903010599,
+    "evaluation_seconds": 0.20094322401564568,
+    "detail": {}
+  },
+  {
+    "task": 22,
+    "training_seconds": 4.3178866599919274,
+    "evaluation_seconds": 0.2485491909319535,
+    "detail": {}
+  },
+  {
+    "task": 23,
+    "training_seconds": 4.491150017012842,
+    "evaluation_seconds": 0.2368082260945812,
+    "detail": {}
+  },
+  {
+    "task": 24,
+    "training_seconds": 4.685152630088851,
+    "evaluation_seconds": 0.24439842195715755,
+    "detail": {}
+  },
+  {
+    "task": 25,
+    "training_seconds": 4.977752197999507,
+    "evaluation_seconds": 0.2566984189907089,
+    "detail": {}
+  },
+  {
+    "task": 26,
+    "training_seconds": 4.970113171031699,
+    "evaluation_seconds": 0.2804127330891788,
+    "detail": {}
+  },
+  {
+    "task": 27,
+    "training_seconds": 5.050966224982403,
+    "evaluation_seconds": 0.32537077902816236,
+    "detail": {}
+  },
+  {
+    "task": 28,
+    "training_seconds": 5.322622554027475,
+    "evaluation_seconds": 0.3190181730315089,
+    "detail": {}
+  },
+  {
+    "task": 29,
+    "training_seconds": 5.539501517079771,
+    "evaluation_seconds": 0.30519889597781,
+    "detail": {}
+  },
+  {
+    "task": 30,
+    "training_seconds": 5.661473406013101,
+    "evaluation_seconds": 0.34088344092015177,
+    "detail": {}
+  },
+  {
+    "task": 31,
+    "training_seconds": 5.735692252987064,
+    "evaluation_seconds": 0.35869773710146546,
+    "detail": {}
+  },
+  {
+    "task": 32,
+    "training_seconds": 5.8596688589314,
+    "evaluation_seconds": 0.3661776570370421,
+    "detail": {}
+  },
+  {
+    "task": 33,
+    "training_seconds": 5.96846386406105,
+    "evaluation_seconds": 0.35055655299220234,
+    "detail": {}
+  },
+  {
+    "task": 34,
+    "training_seconds": 6.010830545099452,
+    "evaluation_seconds": 0.3475078910123557,
+    "detail": {}
+  }
+]

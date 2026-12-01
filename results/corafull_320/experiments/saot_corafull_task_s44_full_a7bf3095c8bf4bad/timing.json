@@ -1,0 +1,667 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 4.955885122995824,
+    "evaluation_seconds": 1.0952289139386266,
+    "detail": {
+      "replay_nodes": 231,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 6.364412303082645,
+    "evaluation_seconds": 1.9338983499910682,
+    "detail": {
+      "replay_nodes": 531,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 6.100027224980295,
+    "evaluation_seconds": 2.8892410419648513,
+    "detail": {
+      "replay_nodes": 768,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 6.127130502020009,
+    "evaluation_seconds": 3.844320154050365,
+    "detail": {
+      "replay_nodes": 1068,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 6.144292721059173,
+    "evaluation_seconds": 4.806115785962902,
+    "detail": {
+      "replay_nodes": 1368,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 5.95410745695699,
+    "evaluation_seconds": 5.7802755610318854,
+    "detail": {
+      "replay_nodes": 1652,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 5.789799678022973,
+    "evaluation_seconds": 6.738956880988553,
+    "detail": {
+      "replay_nodes": 1913,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 6.073112657992169,
+    "evaluation_seconds": 7.73079421708826,
+    "detail": {
+      "replay_nodes": 2195,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 6.013644460006617,
+    "evaluation_seconds": 8.844315881025977,
+    "detail": {
+      "replay_nodes": 2395,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 6.0426754540530965,
+    "evaluation_seconds": 9.797159662935883,
+    "detail": {
+      "replay_nodes": 2643,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 6.039615054964088,
+    "evaluation_seconds": 11.450236691045575,
+    "detail": {
+      "replay_nodes": 2943,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 6.003556011011824,
+    "evaluation_seconds": 12.870281383977272,
+    "detail": {
+      "replay_nodes": 3243,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 5.645181623985991,
+    "evaluation_seconds": 15.474684909917414,
+    "detail": {
+      "replay_nodes": 3543,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 5.790334337041713,
+    "evaluation_seconds": 14.657008548965678,
+    "detail": {
+      "replay_nodes": 3843,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 6.304900633054785,
+    "evaluation_seconds": 16.07862919406034,
+    "detail": {
+      "replay_nodes": 4110,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 5.689091990003362,
+    "evaluation_seconds": 16.543312037014402,
+    "detail": {
+      "replay_nodes": 4410,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 6.215709262993187,
+    "evaluation_seconds": 16.429383768932894,
+    "detail": {
+      "replay_nodes": 4702,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 6.4915190460160375,
+    "evaluation_seconds": 17.925496898940764,
+    "detail": {
+      "replay_nodes": 4952,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 6.207105499110185,
+    "evaluation_seconds": 20.844819930032827,
+    "detail": {
+      "replay_nodes": 5249,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 6.029803847079165,
+    "evaluation_seconds": 20.039202590007335,
+    "detail": {
+      "replay_nodes": 5524,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 5.888314670999534,
+    "evaluation_seconds": 24.187143838964403,
+    "detail": {
+      "replay_nodes": 5824,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 6.0250158989802,
+    "evaluation_seconds": 22.413788757985458,
+    "detail": {
+      "replay_nodes": 5948,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 5.983643444953486,
+    "evaluation_seconds": 24.029548153979704,
+    "detail": {
+      "replay_nodes": 6225,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 6.449136603972875,
+    "evaluation_seconds": 22.894169633975253,
+    "detail": {
+      "replay_nodes": 6384,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 6.58933019998949,
+    "evaluation_seconds": 26.509602490928955,
+    "detail": {
+      "replay_nodes": 6684,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 6.693308145971969,
+    "evaluation_seconds": 25.755490075913258,
+    "detail": {
+      "replay_nodes": 6927,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 6.525659625069238,
+    "evaluation_seconds": 25.763176887994632,
+    "detail": {
+      "replay_nodes": 7227,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 6.705929966992699,
+    "evaluation_seconds": 27.12757294299081,
+    "detail": {
+      "replay_nodes": 7486,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 6.211510880966671,
+    "evaluation_seconds": 29.431788305053487,
+    "detail": {
+      "replay_nodes": 7786,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 6.2468076889635995,
+    "evaluation_seconds": 34.77442584792152,
+    "detail": {
+      "replay_nodes": 8086,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 6.681335861096159,
+    "evaluation_seconds": 32.99781306902878,
+    "detail": {
+      "replay_nodes": 8355,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 6.656362758949399,
+    "evaluation_seconds": 33.096570000983775,
+    "detail": {
+      "replay_nodes": 8654,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 6.795245476998389,
+    "evaluation_seconds": 33.70955338096246,
+    "detail": {
+      "replay_nodes": 8856,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 6.718675418989733,
+    "evaluation_seconds": 33.31867670500651,
+    "detail": {
+      "replay_nodes": 9033,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 6.382904232013971,
+    "evaluation_seconds": 36.654187771026045,
+    "detail": {
+      "replay_nodes": 9069,
+      "adaptations": [
+        "fixed shared split",
+        "matched teacher/student sampling IDs",
+        "sampled adjacency only",
+        "validation-only probe selection",
+        "memory added after task; current graph not duplicated",
+        "identical normalized feature inputs for student/teacher/evaluation"
+      ],
+      "sigma": 0.5,
+      "node_cap": 0,
+      "upstream": "rigmor2002/SAOT"
+    }
+  }
+]

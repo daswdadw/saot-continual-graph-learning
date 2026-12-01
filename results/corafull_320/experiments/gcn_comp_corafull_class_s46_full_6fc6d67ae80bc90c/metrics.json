@@ -1,0 +1,28 @@
+{
+  "AP": 0.1569306408720357,
+  "AF": -0.4187867896740927,
+  "tasks": 35,
+  "config": {
+    "method": "gcn_comp",
+    "dataset": "corafull",
+    "scenario": "class",
+    "seed": 46,
+    "epochs": 500,
+    "probe_epochs": 2000,
+    "lr": 0.001,
+    "alpha": 0.5,
+    "beta": 0.6,
+    "sigma": 0.5,
+    "variant": "full",
+    "buffer": 200,
+    "ot_points": 1024,
+    "node_cap": 0,
+    "source_protocol": "adapted_upstream_clean_evaluation"
+  },
+  "training_seconds": 30.096491973265074,
+  "evaluation_seconds": 43.27088670816738,
+  "peak_gpu_bytes": 369078272,
+  "protocol": "validation_selected_probe_test_only",
+  "author_exact_protocol_verified": false,
+  "seconds_per_task": 0.8598997706647165
+}

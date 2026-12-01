@@ -1,0 +1,28 @@
+{
+  "AP": 0.953002291066306,
+  "AF": -0.009105142425088322,
+  "tasks": 35,
+  "config": {
+    "method": "saot",
+    "dataset": "corafull",
+    "scenario": "task",
+    "seed": 45,
+    "epochs": 100,
+    "probe_epochs": 2000,
+    "lr": 0.001,
+    "alpha": 0.5,
+    "beta": 0.6,
+    "sigma": 0.5,
+    "variant": "no_distill",
+    "buffer": 200,
+    "ot_points": 1024,
+    "node_cap": 0,
+    "source_protocol": "adapted_upstream_clean_evaluation"
+  },
+  "training_seconds": 106.10227912757546,
+  "evaluation_seconds": 617.2221576408483,
+  "peak_gpu_bytes": 3210506752,
+  "protocol": "validation_selected_probe_test_only",
+  "author_exact_protocol_verified": false,
+  "seconds_per_task": 3.0314936893592987
+}

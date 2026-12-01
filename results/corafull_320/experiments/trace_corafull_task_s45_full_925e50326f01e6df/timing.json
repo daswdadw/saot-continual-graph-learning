@@ -1,0 +1,597 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 4.467748571187258,
+    "evaluation_seconds": 0.9650897495448589,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 30
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 21.041719987988472,
+    "evaluation_seconds": 1.9493823796510696,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 55
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 26.327191054821014,
+    "evaluation_seconds": 2.9464269019663334,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 89
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 42.89903435483575,
+    "evaluation_seconds": 3.977998908609152,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 109
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 39.56542148813605,
+    "evaluation_seconds": 5.006307624280453,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 130
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 45.31015257164836,
+    "evaluation_seconds": 5.960881520062685,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 155
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 56.850281931459904,
+    "evaluation_seconds": 6.9204149805009365,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 178
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 64.42519765347242,
+    "evaluation_seconds": 7.936206690967083,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 202
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 77.33642747625709,
+    "evaluation_seconds": 8.921629190444946,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 228
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 70.63580145686865,
+    "evaluation_seconds": 9.723755836486816,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 250
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 83.8615217730403,
+    "evaluation_seconds": 11.009487241506577,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 274
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 84.03455859795213,
+    "evaluation_seconds": 11.643377281725407,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 300
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 93.68993640691042,
+    "evaluation_seconds": 12.725379835814238,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 328
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 90.79243851453066,
+    "evaluation_seconds": 13.679742701351643,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 351
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 78.25691709294915,
+    "evaluation_seconds": 14.832162320613861,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 375
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 133.88324841111898,
+    "evaluation_seconds": 15.760058756917715,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 400
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 138.7904620990157,
+    "evaluation_seconds": 16.602779537439346,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 420
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 146.5047180391848,
+    "evaluation_seconds": 17.397823348641396,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 442
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 158.38055466860533,
+    "evaluation_seconds": 18.709371514618397,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 460
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 181.30929819494486,
+    "evaluation_seconds": 19.318699952214956,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 475
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 180.95734851434827,
+    "evaluation_seconds": 20.84828420355916,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 496
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 197.29912185296416,
+    "evaluation_seconds": 21.31168582290411,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 523
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 212.78100603446364,
+    "evaluation_seconds": 22.96451359242201,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 545
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 197.73560769110918,
+    "evaluation_seconds": 23.331628683954477,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 572
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 230.29234715551138,
+    "evaluation_seconds": 24.841605819761753,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 591
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 233.79910001158714,
+    "evaluation_seconds": 25.66712909564376,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 604
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 226.40879065170884,
+    "evaluation_seconds": 26.414412822574377,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 618
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 257.5395048968494,
+    "evaluation_seconds": 27.538071308284998,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 646
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 275.09221099317074,
+    "evaluation_seconds": 28.978428352624178,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 667
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 274.34056163206697,
+    "evaluation_seconds": 29.505776301026344,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 690
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 283.97270761057734,
+    "evaluation_seconds": 30.407109905034304,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 716
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 297.6447172947228,
+    "evaluation_seconds": 31.167173609137535,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 740
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 296.1980281546712,
+    "evaluation_seconds": 32.67736968398094,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 777
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 326.65962835773826,
+    "evaluation_seconds": 33.68958354368806,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 818
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 337.0033735334873,
+    "evaluation_seconds": 35.561630215495825,
+    "detail": {
+      "source": "HXFlowerSea/TRACE public toy task-IL release",
+      "adaptations": [
+        "common class/task frozen-probe evaluator",
+        "shared split",
+        "first-task fast-to-slow initialization",
+        "best_models stores state dicts as slow_learning expects",
+        "input dimension inferred from data"
+      ],
+      "original_hyperparameters_fully_verified": false,
+      "proxies": 839
+    }
+  }
+]

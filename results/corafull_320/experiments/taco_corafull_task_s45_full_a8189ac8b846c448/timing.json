@@ -1,0 +1,632 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 1.917005921015516,
+    "evaluation_seconds": 0.051864677923731506,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 155,
+      "protected_replay_nodes": 185,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 0.23470385395921767,
+    "evaluation_seconds": 0.014774856972508132,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 388,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 0.21015994402114302,
+    "evaluation_seconds": 0.020744057022966444,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 378,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 0.3005041779251769,
+    "evaluation_seconds": 0.044235363020561635,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 723,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 0.26564929890446365,
+    "evaluation_seconds": 0.053718997980467975,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 653,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 0.21903722104616463,
+    "evaluation_seconds": 0.058024885947816074,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 517,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 0.23351629206445068,
+    "evaluation_seconds": 0.06999429105781019,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 621,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 0.2198455110192299,
+    "evaluation_seconds": 0.07233285205438733,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 707,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 0.1911766768898815,
+    "evaluation_seconds": 0.09166565106716007,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 760,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 0.20504938601516187,
+    "evaluation_seconds": 0.08784256293438375,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 912,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 0.2628706860123202,
+    "evaluation_seconds": 0.10891469800844789,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1035,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 0.2568858669837937,
+    "evaluation_seconds": 0.10396967793349177,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1214,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 0.36171605403069407,
+    "evaluation_seconds": 0.11614760698284954,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1359,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 0.38453098200261593,
+    "evaluation_seconds": 0.13403039798140526,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1526,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 0.2741847940487787,
+    "evaluation_seconds": 0.14587282703723758,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1591,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 0.263074891990982,
+    "evaluation_seconds": 0.15076183306518942,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1729,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 0.3277323809452355,
+    "evaluation_seconds": 0.1738333699759096,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 1951,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 0.406650981050916,
+    "evaluation_seconds": 0.18559689598623663,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2107,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 0.2863974840147421,
+    "evaluation_seconds": 0.18857386196032166,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2145,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 0.2994202090194449,
+    "evaluation_seconds": 0.1843399959616363,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2278,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 0.2792872659629211,
+    "evaluation_seconds": 0.20074285904411227,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2366,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 0.32442875299602747,
+    "evaluation_seconds": 0.1771570419659838,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2422,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 0.27474561403505504,
+    "evaluation_seconds": 0.20461356407031417,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2543,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 0.24468615802470595,
+    "evaluation_seconds": 0.18604456295724958,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2621,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 0.3334449609974399,
+    "evaluation_seconds": 0.2173322420567274,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2807,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 0.46211948001291603,
+    "evaluation_seconds": 0.23964049806818366,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 2916,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 0.3864264750154689,
+    "evaluation_seconds": 0.23138050502166152,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3194,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 0.43521119898650795,
+    "evaluation_seconds": 0.25690544897224754,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3320,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 0.4091537779895589,
+    "evaluation_seconds": 0.3067939030006528,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3576,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 0.4505982049740851,
+    "evaluation_seconds": 0.3059355519944802,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3644,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 0.3149318560026586,
+    "evaluation_seconds": 0.2901094179833308,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3717,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 0.31244616606272757,
+    "evaluation_seconds": 0.30156495003029704,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3844,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 0.3754812160041183,
+    "evaluation_seconds": 0.32490157592110336,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 3925,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 0.374687553034164,
+    "evaluation_seconds": 0.2694858700269833,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 4057,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 0.27407001494430006,
+    "evaluation_seconds": 0.2972427640343085,
+    "detail": {
+      "source": "hanxiaoxue114/TACO coarsening_utils.py and models.py",
+      "adaptations": [
+        "disjoint SAOT tasks replace original temporal datasets",
+        "shared split",
+        "coarse labels aggregate train nodes only",
+        "fixed epochs; no validation labels reused for coarsening"
+      ],
+      "coarsening_rate": 0.5,
+      "coarse_nodes": 4077,
+      "protected_replay_nodes": 200,
+      "status": "adapted_TACO; author SAOT benchmark configuration unavailable"
+    }
+  }
+]

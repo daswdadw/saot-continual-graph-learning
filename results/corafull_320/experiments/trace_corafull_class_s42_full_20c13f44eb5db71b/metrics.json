@@ -1,0 +1,28 @@
+{
+  "AP": 0.5042371943593025,
+  "AF": 0.10539285487988416,
+  "tasks": 35,
+  "config": {
+    "method": "trace",
+    "dataset": "corafull",
+    "scenario": "class",
+    "seed": 42,
+    "epochs": 300,
+    "probe_epochs": 2000,
+    "lr": 0.0003,
+    "alpha": 0.5,
+    "beta": 0.6,
+    "sigma": 0.5,
+    "variant": "full",
+    "buffer": 200,
+    "ot_points": 1024,
+    "node_cap": 0,
+    "source_protocol": "adapted_upstream_clean_evaluation"
+  },
+  "training_seconds": 5345.461945644347,
+  "evaluation_seconds": 50.70960179413669,
+  "peak_gpu_bytes": 8539337216,
+  "protocol": "validation_selected_probe_test_only",
+  "author_exact_protocol_verified": false,
+  "seconds_per_task": 152.72748416126706
+}

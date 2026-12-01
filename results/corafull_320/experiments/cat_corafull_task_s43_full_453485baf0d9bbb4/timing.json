@@ -1,0 +1,772 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 11.086950383963995,
+    "evaluation_seconds": 0.02409616590011865,
+    "detail": {
+      "memory_nodes": 4,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 9.269715975038707,
+    "evaluation_seconds": 0.022141900029964745,
+    "detail": {
+      "memory_nodes": 8,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 8.985565602895804,
+    "evaluation_seconds": 0.023766136029735208,
+    "detail": {
+      "memory_nodes": 12,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 9.394506357959472,
+    "evaluation_seconds": 0.04210089205298573,
+    "detail": {
+      "memory_nodes": 16,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 9.105753475101665,
+    "evaluation_seconds": 0.053541232948191464,
+    "detail": {
+      "memory_nodes": 20,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 9.19058050494641,
+    "evaluation_seconds": 0.061306479037739336,
+    "detail": {
+      "memory_nodes": 24,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 9.290665540960617,
+    "evaluation_seconds": 0.07302422495558858,
+    "detail": {
+      "memory_nodes": 28,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 9.092922328971326,
+    "evaluation_seconds": 0.07076899497769773,
+    "detail": {
+      "memory_nodes": 32,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 8.522505320957862,
+    "evaluation_seconds": 0.0806691829347983,
+    "detail": {
+      "memory_nodes": 36,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 8.977589519927278,
+    "evaluation_seconds": 0.09808325697667897,
+    "detail": {
+      "memory_nodes": 40,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 9.48360917402897,
+    "evaluation_seconds": 0.08634388993959874,
+    "detail": {
+      "memory_nodes": 44,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 9.040636484045535,
+    "evaluation_seconds": 0.11243979504797608,
+    "detail": {
+      "memory_nodes": 48,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 9.094552880036645,
+    "evaluation_seconds": 0.10058443807065487,
+    "detail": {
+      "memory_nodes": 52,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 9.407335657975636,
+    "evaluation_seconds": 0.1440838169073686,
+    "detail": {
+      "memory_nodes": 56,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 9.124950243043713,
+    "evaluation_seconds": 0.13296137505676597,
+    "detail": {
+      "memory_nodes": 60,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 9.044129912974313,
+    "evaluation_seconds": 0.15059525496326387,
+    "detail": {
+      "memory_nodes": 64,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 9.717219356098212,
+    "evaluation_seconds": 0.17934356501791626,
+    "detail": {
+      "memory_nodes": 68,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 9.248215781990439,
+    "evaluation_seconds": 0.18862398399505764,
+    "detail": {
+      "memory_nodes": 72,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 9.523514784057625,
+    "evaluation_seconds": 0.17440653406083584,
+    "detail": {
+      "memory_nodes": 76,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 9.248428868013434,
+    "evaluation_seconds": 0.1860714079812169,
+    "detail": {
+      "memory_nodes": 80,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 9.213292761938646,
+    "evaluation_seconds": 0.1917339749634266,
+    "detail": {
+      "memory_nodes": 84,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 9.052763827960007,
+    "evaluation_seconds": 0.203485353034921,
+    "detail": {
+      "memory_nodes": 88,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 9.099798054085113,
+    "evaluation_seconds": 0.1890397759852931,
+    "detail": {
+      "memory_nodes": 92,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 8.874705743975937,
+    "evaluation_seconds": 0.22642035398166627,
+    "detail": {
+      "memory_nodes": 96,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 9.35099209297914,
+    "evaluation_seconds": 0.22091432695742697,
+    "detail": {
+      "memory_nodes": 100,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 9.024589185952209,
+    "evaluation_seconds": 0.25205015600658953,
+    "detail": {
+      "memory_nodes": 104,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 9.593716026982293,
+    "evaluation_seconds": 0.25898134300950915,
+    "detail": {
+      "memory_nodes": 108,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 9.18083461408969,
+    "evaluation_seconds": 0.24369099200703204,
+    "detail": {
+      "memory_nodes": 112,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 9.557839832035825,
+    "evaluation_seconds": 0.28099645499605685,
+    "detail": {
+      "memory_nodes": 116,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 9.066222510999069,
+    "evaluation_seconds": 0.2856611639726907,
+    "detail": {
+      "memory_nodes": 120,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 8.68571522901766,
+    "evaluation_seconds": 0.28675379406195134,
+    "detail": {
+      "memory_nodes": 124,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 8.970165141043253,
+    "evaluation_seconds": 0.3109234399162233,
+    "detail": {
+      "memory_nodes": 128,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 8.815256508998573,
+    "evaluation_seconds": 0.29356400202959776,
+    "detail": {
+      "memory_nodes": 132,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 8.494673795066774,
+    "evaluation_seconds": 0.3109472200740129,
+    "detail": {
+      "memory_nodes": 136,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 8.087107685976662,
+    "evaluation_seconds": 0.3111774979624897,
+    "detail": {
+      "memory_nodes": 140,
+      "condensation": {
+        "n_encoders": 5000,
+        "feat_lr": 0.001,
+        "hid_dim": 512,
+        "emb_dim": 256,
+        "n_layers": 2,
+        "hop": 1,
+        "activation": true,
+        "feat_init": "randomChoice",
+        "update_epoch": 10,
+        "otp": true
+      },
+      "budget_units": "official total nodes per task",
+      "adaptation": "shared split; PUMA task-local pseudo-label fit; fixed epochs"
+    }
+  }
+]

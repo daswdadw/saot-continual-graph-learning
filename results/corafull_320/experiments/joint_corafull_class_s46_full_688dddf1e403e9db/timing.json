@@ -1,0 +1,387 @@
+[
+  {
+    "task": 0,
+    "training_seconds": 2.18993048008997,
+    "evaluation_seconds": 0.061499583069235086,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 1,
+    "training_seconds": 1.820069673936814,
+    "evaluation_seconds": 0.008968980982899666,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 2,
+    "training_seconds": 2.7734053269959986,
+    "evaluation_seconds": 0.012058826046995819,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 3,
+    "training_seconds": 7.926425497978926,
+    "evaluation_seconds": 0.0360257689608261,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 4,
+    "training_seconds": 10.192437289981171,
+    "evaluation_seconds": 0.04067075997591019,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 5,
+    "training_seconds": 10.225475218030624,
+    "evaluation_seconds": 0.04728423699270934,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 6,
+    "training_seconds": 11.835325338994153,
+    "evaluation_seconds": 0.0563544980250299,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 7,
+    "training_seconds": 13.592610494000837,
+    "evaluation_seconds": 0.06085669808089733,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 8,
+    "training_seconds": 13.318325133994222,
+    "evaluation_seconds": 0.05895543203223497,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 9,
+    "training_seconds": 12.466188924037851,
+    "evaluation_seconds": 0.05579194100573659,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 10,
+    "training_seconds": 13.4845971489558,
+    "evaluation_seconds": 0.062009389977902174,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 11,
+    "training_seconds": 14.579880694043823,
+    "evaluation_seconds": 0.06278821895830333,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 12,
+    "training_seconds": 22.830928431940265,
+    "evaluation_seconds": 0.090105903102085,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 13,
+    "training_seconds": 25.587456583045423,
+    "evaluation_seconds": 0.11312188999727368,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 14,
+    "training_seconds": 24.21694944810588,
+    "evaluation_seconds": 0.10461340995971113,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 15,
+    "training_seconds": 27.37130666594021,
+    "evaluation_seconds": 0.12564177496824414,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 16,
+    "training_seconds": 32.4343408200657,
+    "evaluation_seconds": 0.15201233502011746,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 17,
+    "training_seconds": 33.01349662197754,
+    "evaluation_seconds": 0.1647724179783836,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 18,
+    "training_seconds": 25.20410825998988,
+    "evaluation_seconds": 0.13210161495953798,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 19,
+    "training_seconds": 39.35130461200606,
+    "evaluation_seconds": 0.13497001898940653,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 20,
+    "training_seconds": 38.97230190993287,
+    "evaluation_seconds": 0.1433556090341881,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 21,
+    "training_seconds": 32.739296373096295,
+    "evaluation_seconds": 0.1446491020033136,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 22,
+    "training_seconds": 42.167683837004006,
+    "evaluation_seconds": 0.16596908902283758,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 23,
+    "training_seconds": 42.89444918895606,
+    "evaluation_seconds": 0.1787932210136205,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 24,
+    "training_seconds": 43.80685192300007,
+    "evaluation_seconds": 0.1795377660309896,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 25,
+    "training_seconds": 37.811964289983734,
+    "evaluation_seconds": 0.1875896769342944,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 26,
+    "training_seconds": 35.05464802600909,
+    "evaluation_seconds": 0.24337466398719698,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 27,
+    "training_seconds": 36.6498589880066,
+    "evaluation_seconds": 0.1817707970039919,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 28,
+    "training_seconds": 39.212407185928896,
+    "evaluation_seconds": 0.2484886310994625,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 29,
+    "training_seconds": 42.954480760963634,
+    "evaluation_seconds": 0.20363960205577314,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 30,
+    "training_seconds": 42.55285714101046,
+    "evaluation_seconds": 0.21831904794089496,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 31,
+    "training_seconds": 41.78253395098727,
+    "evaluation_seconds": 0.25269412191119045,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 32,
+    "training_seconds": 42.776796731050126,
+    "evaluation_seconds": 0.20255616097711027,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 33,
+    "training_seconds": 42.751720373984426,
+    "evaluation_seconds": 0.20463780395220965,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  },
+  {
+    "task": 34,
+    "training_seconds": 44.099313235026784,
+    "evaluation_seconds": 0.20933313097339123,
+    "detail": {
+      "history": "all tasks; all training nodes",
+      "replay": false,
+      "protocol": "fresh full joint model at each stage; mean task CE",
+      "caveat": "full-joint reference; paper exact joint architecture/epochs not released"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "AP": 0.9520899227687291,
+  "AF": -0.0031752375995411594,
+  "tasks": 35,
+  "config": {
+    "method": "puma",
+    "dataset": "corafull",
+    "scenario": "task",
+    "seed": 42,
+    "epochs": 500,
+    "probe_epochs": 2000,
+    "lr": 0.001,
+    "alpha": 0.5,
+    "beta": 0.6,
+    "sigma": 0.5,
+    "variant": "full",
+    "buffer": 200,
+    "ot_points": 1024,
+    "node_cap": 0,
+    "source_protocol": "adapted_upstream_clean_evaluation"
+  },
+  "training_seconds": 148.1611555160489,
+  "evaluation_seconds": 6.044401625054888,
+  "peak_gpu_bytes": 727186944,
+  "protocol": "supervised_direct_head_test_only",
+  "author_exact_protocol_verified": false,
+  "seconds_per_task": 4.233175871887111
+}

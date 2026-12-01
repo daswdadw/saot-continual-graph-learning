@@ -1,0 +1,13 @@
+{
+  "expected": 320,
+  "verified": 320,
+  "missing": [],
+  "invalid": [],
+  "whole_paper_complete": false,
+  "scope": "CoraFull adapter suite",
+  "checkpoint_policy": "existing outputs preserved; compact runs store final weights and all stage metrics",
+  "source_roots": [
+    "/root/saot-continual-graph-learning/official_reproduction",
+    "/root/autodl-tmp/saot-trace-recovery/compact_final_only"
+  ]
+}

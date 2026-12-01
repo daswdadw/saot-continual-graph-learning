@@ -1,0 +1,578 @@
+{
+  "dataset": "corafull",
+  "seed": 44,
+  "tasks": [
+    {
+      "file": "task00.pt",
+      "sha256": "6691e64ca88dca7656ba5e0de57c37bfb46485e5d227e0738d5634b9f624014a",
+      "nodes": 309,
+      "edges": 1318,
+      "original_classes": [
+        0,
+        1
+      ],
+      "classes": [
+        0,
+        1
+      ]
+    },
+    {
+      "file": "task01.pt",
+      "sha256": "6200034d9b418b1b312baa20ae7b236c94e156f39dff58c7e73d5c12d75140ef",
+      "nodes": 621,
+      "edges": 2164,
+      "original_classes": [
+        2,
+        3
+      ],
+      "classes": [
+        2,
+        3
+      ]
+    },
+    {
+      "file": "task02.pt",
+      "sha256": "59b40a063a1d6063d58566aa6a21d277fb72cdec2d41f9d3dd7b81c4b5fc310d",
+      "nodes": 368,
+      "edges": 1072,
+      "original_classes": [
+        4,
+        5
+      ],
+      "classes": [
+        4,
+        5
+      ]
+    },
+    {
+      "file": "task03.pt",
+      "sha256": "668d80ae0147b8c008868456ae22bdb31bfc7b89e33d05326cfca95e537286f2",
+      "nodes": 1067,
+      "edges": 4914,
+      "original_classes": [
+        6,
+        7
+      ],
+      "classes": [
+        6,
+        7
+      ]
+    },
+    {
+      "file": "task04.pt",
+      "sha256": "87fe565d5af1368d431df7b8df18df6fcaf4f9e85292be096d080da46f3ec518",
+      "nodes": 582,
+      "edges": 2520,
+      "original_classes": [
+        8,
+        9
+      ],
+      "classes": [
+        8,
+        9
+      ]
+    },
+    {
+      "file": "task05.pt",
+      "sha256": "3d9326b0e14eaf880b32cf9ec31f8361bbfe279cc2679560ceda387f0a601bad",
+      "nodes": 364,
+      "edges": 1138,
+      "original_classes": [
+        10,
+        11
+      ],
+      "classes": [
+        10,
+        11
+      ]
+    },
+    {
+      "file": "task06.pt",
+      "sha256": "02611c4dfde250631797c13ab028e5a7e91686bab9a3ddba4435f927c16dd94b",
+      "nodes": 623,
+      "edges": 2556,
+      "original_classes": [
+        12,
+        13
+      ],
+      "classes": [
+        12,
+        13
+      ]
+    },
+    {
+      "file": "task07.pt",
+      "sha256": "7ba71ff6e29937d49d41d1704d4552b96797d7b104548d2d0a2a35db849f2d5a",
+      "nodes": 479,
+      "edges": 1568,
+      "original_classes": [
+        14,
+        15
+      ],
+      "classes": [
+        14,
+        15
+      ]
+    },
+    {
+      "file": "task08.pt",
+      "sha256": "08df008fd3dde2ffa1fcd5f37ced48d6f559bcbcfcd316c7a2195fec5186ab7d",
+      "nodes": 226,
+      "edges": 686,
+      "original_classes": [
+        16,
+        17
+      ],
+      "classes": [
+        16,
+        17
+      ]
+    },
+    {
+      "file": "task09.pt",
+      "sha256": "93d979ab30289cb34bfde69b7bc652ef4b06eb130d0e1235397977e8bb858ac8",
+      "nodes": 515,
+      "edges": 1214,
+      "original_classes": [
+        18,
+        19
+      ],
+      "classes": [
+        18,
+        19
+      ]
+    },
+    {
+      "file": "task10.pt",
+      "sha256": "b3d7c91740f18721cf5561c968e8b4167d1869ffce0707da511390cf568555d6",
+      "nodes": 674,
+      "edges": 2436,
+      "original_classes": [
+        20,
+        21
+      ],
+      "classes": [
+        20,
+        21
+      ]
+    },
+    {
+      "file": "task11.pt",
+      "sha256": "8322d6ef5d3d71d8c3e36d9eb81abfc176d3d69bca4edefba43ce7140e4e314d",
+      "nodes": 610,
+      "edges": 1658,
+      "original_classes": [
+        22,
+        23
+      ],
+      "classes": [
+        22,
+        23
+      ]
+    },
+    {
+      "file": "task12.pt",
+      "sha256": "632624e6015d544224303c9821797e8c90e22c90efc17c28f875c2ed3e95d273",
+      "nodes": 649,
+      "edges": 2120,
+      "original_classes": [
+        24,
+        25
+      ],
+      "classes": [
+        24,
+        25
+      ]
+    },
+    {
+      "file": "task13.pt",
+      "sha256": "388091b6fc077b00bdb17e53c7fbc860b5320c9a146177d547bcf8f987284b3e",
+      "nodes": 1067,
+      "edges": 6696,
+      "original_classes": [
+        26,
+        27
+      ],
+      "classes": [
+        26,
+        27
+      ]
+    },
+    {
+      "file": "task14.pt",
+      "sha256": "9249c30b9cc94cf49e1f43dc5bce5613f0b11f54c00daaf6a995fc0393bba2f8",
+      "nodes": 579,
+      "edges": 2494,
+      "original_classes": [
+        28,
+        29
+      ],
+      "classes": [
+        28,
+        29
+      ]
+    },
+    {
+      "file": "task15.pt",
+      "sha256": "8c194c84f1ad66a535a4f88cb31a5c666848401c7d6359a9d32b6a34beb4910d",
+      "nodes": 597,
+      "edges": 1786,
+      "original_classes": [
+        30,
+        31
+      ],
+      "classes": [
+        30,
+        31
+      ]
+    },
+    {
+      "file": "task16.pt",
+      "sha256": "4e45bdf79c33f10d65507506a8cc3ad8bec552164024d7a3e28aa98c8a6488a9",
+      "nodes": 1009,
+      "edges": 3220,
+      "original_classes": [
+        32,
+        33
+      ],
+      "classes": [
+        32,
+        33
+      ]
+    },
+    {
+      "file": "task17.pt",
+      "sha256": "a709ea2c5a2cab06a17049a21d2fe6202ed6aa8789d29f4f5867d95728c23af6",
+      "nodes": 660,
+      "edges": 2798,
+      "original_classes": [
+        34,
+        35
+      ],
+      "classes": [
+        34,
+        35
+      ]
+    },
+    {
+      "file": "task18.pt",
+      "sha256": "e7206975b63c08ae083feff2accfe3e8b18a5dc20ed4fa22981391c8b62ceecc",
+      "nodes": 456,
+      "edges": 2844,
+      "original_classes": [
+        36,
+        37
+      ],
+      "classes": [
+        36,
+        37
+      ]
+    },
+    {
+      "file": "task19.pt",
+      "sha256": "eae9df01056c4cea88e4262964edef97ff5546b602930550add3844ef3eb31b9",
+      "nodes": 689,
+      "edges": 2290,
+      "original_classes": [
+        38,
+        39
+      ],
+      "classes": [
+        38,
+        39
+      ]
+    },
+    {
+      "file": "task20.pt",
+      "sha256": "8b5abb850e409e8a9647a77d0347b52379e28624dafb50cbcba82ed404ad4649",
+      "nodes": 485,
+      "edges": 1566,
+      "original_classes": [
+        40,
+        41
+      ],
+      "classes": [
+        40,
+        41
+      ]
+    },
+    {
+      "file": "task21.pt",
+      "sha256": "30c031346106877cfd846a219805620251058a95ee8c15488662e45d3d704dcc",
+      "nodes": 147,
+      "edges": 364,
+      "original_classes": [
+        42,
+        43
+      ],
+      "classes": [
+        42,
+        43
+      ]
+    },
+    {
+      "file": "task22.pt",
+      "sha256": "f2a8ae1039bd66012a471a6ca777dc930acb03d8739a8281016eb61185151fb0",
+      "nodes": 499,
+      "edges": 1222,
+      "original_classes": [
+        44,
+        45
+      ],
+      "classes": [
+        44,
+        45
+      ]
+    },
+    {
+      "file": "task23.pt",
+      "sha256": "19a9f4c0057626f5407330b38d3904ae0fcf351caedfeeab9c4557caaa90d471",
+      "nodes": 196,
+      "edges": 384,
+      "original_classes": [
+        46,
+        47
+      ],
+      "classes": [
+        46,
+        47
+      ]
+    },
+    {
+      "file": "task24.pt",
+      "sha256": "db4da037ff727203722558a046523140cd9a67fc587fe198b5bfd1af6e66bed8",
+      "nodes": 842,
+      "edges": 3004,
+      "original_classes": [
+        48,
+        49
+      ],
+      "classes": [
+        48,
+        49
+      ]
+    },
+    {
+      "file": "task25.pt",
+      "sha256": "1fed72f5f38ee532856ead22d88c8f93ff439893ddfb2663d377be778386b32a",
+      "nodes": 697,
+      "edges": 3326,
+      "original_classes": [
+        50,
+        51
+      ],
+      "classes": [
+        50,
+        51
+      ]
+    },
+    {
+      "file": "task26.pt",
+      "sha256": "49a9f30947579ee42ef2595abee0dd2fa2e1cbd64c7be0c7040683c6513eaa03",
+      "nodes": 1151,
+      "edges": 3668,
+      "original_classes": [
+        52,
+        53
+      ],
+      "classes": [
+        52,
+        53
+      ]
+    },
+    {
+      "file": "task27.pt",
+      "sha256": "fc28b0db4c5d4f90bc53f2394f41d7770d58a5f563a463b17ae4c24a43dac4ff",
+      "nodes": 572,
+      "edges": 2068,
+      "original_classes": [
+        54,
+        55
+      ],
+      "classes": [
+        54,
+        55
+      ]
+    },
+    {
+      "file": "task28.pt",
+      "sha256": "80d985f0643f1397b525e0414e30fd8ca4274c7c5b736a945f660c72ab0ba376",
+      "nodes": 1252,
+      "edges": 3692,
+      "original_classes": [
+        56,
+        57
+      ],
+      "classes": [
+        56,
+        57
+      ]
+    },
+    {
+      "file": "task29.pt",
+      "sha256": "7cca118ec729161c028b8908ced5cc24054809372ba23669518306fc85f487a4",
+      "nodes": 513,
+      "edges": 2862,
+      "original_classes": [
+        58,
+        59
+      ],
+      "classes": [
+        58,
+        59
+      ]
+    },
+    {
+      "file": "task30.pt",
+      "sha256": "fcbbe8ee4d88e11d755065d446759fa48d216f7277419c92ec22c8708e132e7e",
+      "nodes": 336,
+      "edges": 1402,
+      "original_classes": [
+        60,
+        61
+      ],
+      "classes": [
+        60,
+        61
+      ]
+    },
+    {
+      "file": "task31.pt",
+      "sha256": "31cb9caec1cee2e3a95c252e010142eab22e9d2abeafd0a0631b18dc99edc138",
+      "nodes": 456,
+      "edges": 1228,
+      "original_classes": [
+        62,
+        63
+      ],
+      "classes": [
+        62,
+        63
+      ]
+    },
+    {
+      "file": "task32.pt",
+      "sha256": "195ad5ecb754e879e0d69582df005f769fff15fcd15ff29c15dc083c8ee93bbb",
+      "nodes": 238,
+      "edges": 526,
+      "original_classes": [
+        64,
+        65
+      ],
+      "classes": [
+        64,
+        65
+      ]
+    },
+    {
+      "file": "task33.pt",
+      "sha256": "93286b401dbf7c6ddede6182a22eea30f8233d736ba705a53a2ca64fa9199cfe",
+      "nodes": 221,
+      "edges": 334,
+      "original_classes": [
+        66,
+        67
+      ],
+      "classes": [
+        66,
+        67
+      ]
+    },
+    {
+      "file": "task34.pt",
+      "sha256": "d372e5e455d884504b7adbab0a7277900daa823a80464cd4e3468c2e65845bea",
+      "nodes": 44,
+      "edges": 104,
+      "original_classes": [
+        68,
+        69
+      ],
+      "classes": [
+        68,
+        69
+      ]
+    }
+  ],
+  "removed_classes": [],
+  "label_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": 14,
+    "15": 15,
+    "16": 16,
+    "17": 17,
+    "18": 18,
+    "19": 19,
+    "20": 20,
+    "21": 21,
+    "22": 22,
+    "23": 23,
+    "24": 24,
+    "25": 25,
+    "26": 26,
+    "27": 27,
+    "28": 28,
+    "29": 29,
+    "30": 30,
+    "31": 31,
+    "32": 32,
+    "33": 33,
+    "34": 34,
+    "35": 35,
+    "36": 36,
+    "37": 37,
+    "38": 38,
+    "39": 39,
+    "40": 40,
+    "41": 41,
+    "42": 42,
+    "43": 43,
+    "44": 44,
+    "45": 45,
+    "46": 46,
+    "47": 47,
+    "48": 48,
+    "49": 49,
+    "50": 50,
+    "51": 51,
+    "52": 52,
+    "53": 53,
+    "54": 54,
+    "55": 55,
+    "56": 56,
+    "57": 57,
+    "58": 58,
+    "59": 59,
+    "60": 60,
+    "61": 61,
+    "62": 62,
+    "63": 63,
+    "64": 64,
+    "65": 65,
+    "66": 66,
+    "67": 67,
+    "68": 68,
+    "69": 69
+  },
+  "original_nodes": 19793,
+  "task_order": "ascending retained original class IDs; fixed across seeds",
+  "splits": "stratified per-class 60/20/20; explicit sklearn random states",
+  "adjacency": "symmetrized binary; no self loops stored; no inter-task edges",
+  "author_exact_split_verified": false,
+  "deviations": [
+    "Author split files unavailable; deterministic re-split.",
+    "Reddit/Products filtering uses minimum population; original filtered IDs not released."
+  ]
+}

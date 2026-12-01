@@ -1,0 +1,7382 @@
+[
+  {
+    "id": "joint_corafull_class_s42_full_0c9cbd1efc2f540d",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_class_s43_full_dc9d79c9703dcd94",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_class_s44_full_44d6f628adf2ce37",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_class_s45_full_b9405fec4b31ea30",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_class_s46_full_688dddf1e403e9db",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_task_s42_full_a943169888d44141",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_task_s43_full_74bf0eabea306129",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_task_s44_full_93d6d13350470185",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_task_s45_full_a7acfbdb02d39d41",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "joint_corafull_task_s46_full_7a2e0e7cc2e78b74",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "joint",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_class_s42_full_ba519364e7d453e1",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_class_s43_full_a05cb2adaf6045a5",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_class_s44_full_d3f2554644e01642",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_class_s45_full_1033cfb29c75cf7b",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_class_s46_full_f0e79aeab1643d1e",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_task_s42_full_76647a7d189fae90",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_task_s43_full_8d7a02bf7aad5378",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_task_s44_full_db49916a03e1b5f1",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_task_s45_full_7572aac9adc7dece",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "twp_corafull_task_s46_full_f9cc3db17d5b67a1",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "twp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_class_s42_full_1290662a47326543",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_class_s43_full_9ab1dd49653a8509",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_class_s44_full_f77fd8bd47f5cc91",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_class_s45_full_19edd78508c43008",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_class_s46_full_a59980b31efafa2f",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_task_s42_full_9fba19ee0956c3bc",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_task_s43_full_38765868e0ea74eb",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_task_s44_full_2a0c748d25088975",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_task_s45_full_85242cdbc8a7c1cf",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "ergnn_corafull_task_s46_full_11a234b63f24b2c4",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "ergnn",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_class_s42_full_c31b9b17d23889e7",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_class_s43_full_86b077988619b476",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_class_s44_full_abd6a221cdd7513b",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_class_s45_full_848393c6f08f5645",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_class_s46_full_2e890a683ea57be9",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_task_s42_full_f515b3bba23f9ddf",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_task_s43_full_453485baf0d9bbb4",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_task_s44_full_9ffcd2986ec386fe",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_task_s45_full_7495791b834f9fb5",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "cat_corafull_task_s46_full_d111fc3e8a763906",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "cat",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_class_s42_full_e6ae81bad54ea517",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_class_s43_full_3348ee65f14e27ab",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_class_s44_full_24d634d47ea1b037",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_class_s45_full_7c3726da8aa4fd49",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_class_s46_full_f44801a8094b7105",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_task_s42_full_bbf5c6846f0c2c9c",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_task_s43_full_339cbfab55ec6e39",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_task_s44_full_b092e32c7257c486",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_task_s45_full_a8189ac8b846c448",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "taco_corafull_task_s46_full_571a0c253136601a",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "taco",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 50,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_class_s42_full_6d2696fd356445aa",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_class_s43_full_1cfd65925f4847a2",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_class_s44_full_e0ca4e009d7f38de",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_class_s45_full_b74dbe4c0a20b356",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_class_s46_full_256162911b7767f2",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_task_s42_full_7f0e065f261394e3",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_task_s43_full_21cd4d4f9f8befda",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_task_s44_full_b4577ea188ce64b8",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_task_s45_full_76e3b5a2e8796bee",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "puma_corafull_task_s46_full_961335374c775e32",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "puma",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_class_s42_full_7a85aeb856a3fc2d",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_class_s43_full_4c674fb80c3f56b8",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_class_s44_full_ad9d46472396fa44",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_class_s45_full_4913fe3edd9e63e2",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_class_s46_full_9a237c9ab97b6375",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_task_s42_full_a3a07e466e6b0be1",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_task_s43_full_c3740952ede7de5f",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_task_s44_full_067574dcdd844c77",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_task_s45_full_5689a55987c2c296",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gae_corafull_task_s46_full_75c8df46b6e03b4f",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gae",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 200,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_class_s42_full_f8595329bc17a288",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_class_s43_full_79c273fb4e3e905e",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_class_s44_full_7c92aacd975386d3",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_class_s45_full_79788c2317795bcc",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_class_s46_full_cd829d4142c27ceb",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_task_s42_full_865ff9f55fe6aeb7",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_task_s43_full_5c119bc981f1bfbb",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_task_s44_full_6f55ec2c31918923",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_task_s45_full_b393fcb7173e9502",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "dgi_corafull_task_s46_full_28166be47c048083",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "dgi",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_class_s42_full_f300ee68cf3d1346",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_class_s43_full_8d90ae98810ef2e6",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_class_s44_full_df2c9cbad34624ac",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_class_s45_full_996525fc44d77517",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_class_s46_full_fbcc22aef7f9b19a",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_task_s42_full_44ff278078a2494a",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_task_s43_full_bb9e099c0466c53c",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_task_s44_full_a080dd802b26344c",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_task_s45_full_c6d1cc4995715a42",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gbt_corafull_task_s46_full_0646a5078d766d74",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gbt",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_class_s42_full_d974af66642e1976",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_class_s43_full_8e54964a7516804a",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_class_s44_full_f8a0b432b671b57c",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_class_s45_full_7d94caf1ff7caa17",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_class_s46_full_a689611b9ed7614e",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_task_s42_full_46ce5d35e8fa31b5",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_task_s43_full_0cc1d96e3e42dec3",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_task_s44_full_f9339781b05fec78",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_task_s45_full_a5628647c4588fb3",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_clu_corafull_task_s46_full_30c95d529e6ff010",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_clu",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_class_s42_full_c68baa461ca399fd",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_class_s43_full_e075dd3f2055f4f1",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_class_s44_full_600258629c61bc0d",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_class_s45_full_c9e04b6c2a832ba4",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_class_s46_full_17f6594849d14ffa",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_task_s42_full_1d7a108507518651",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_task_s43_full_de5c0ac05b55aa59",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_task_s44_full_068b470a31ea7a6f",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_task_s45_full_97f4482bacc2334b",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_par_corafull_task_s46_full_3d28f7e2a35d385b",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_par",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 1000,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_class_s42_full_9dd0386c02318e57",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_class_s43_full_12ff3165a1d3f864",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_class_s44_full_d80ee9b772ccca51",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_class_s45_full_b1ed8276fc34b4ed",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_class_s46_full_6fc6d67ae80bc90c",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_task_s42_full_36acbc8647cf3f84",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_task_s43_full_59216f52a3558ea0",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_task_s44_full_9b71a095c81597c7",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_task_s45_full_4cbc32606531112d",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "gcn_comp_corafull_task_s46_full_43adfa3ee56c1449",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "gcn_comp",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 500,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_class_s42_full_20c13f44eb5db71b",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_class_s43_full_ee53a8270907144e",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_class_s44_full_537a3e13abadfecf",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_class_s45_full_f8739cbb81c66674",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_class_s46_full_6ae91af2a758abec",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_task_s42_full_07aacff41f10a9c9",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_task_s43_full_79a5a27ce008f9a6",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_task_s44_full_68b4f5f84e6603f5",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_task_s45_full_925e50326f01e6df",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "trace_corafull_task_s46_full_98e7885d0aa6fc33",
+    "groups": [
+      "main"
+    ],
+    "config": {
+      "method": "trace",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 300,
+      "probe_epochs": 2000,
+      "lr": 0.0003,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_f73ae034c2d3595d",
+    "groups": [
+      "main",
+      "buffer",
+      "alpha",
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_0aee2924097b0c1a",
+    "groups": [
+      "main",
+      "buffer",
+      "alpha",
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_0477513260f2c73c",
+    "groups": [
+      "main",
+      "buffer",
+      "alpha",
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_b6b96f0d2b9d9fce",
+    "groups": [
+      "main",
+      "buffer",
+      "alpha",
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_edf321582fd5b796",
+    "groups": [
+      "main",
+      "buffer",
+      "alpha",
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_full_972b41572f7397d3",
+    "groups": [
+      "main",
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_full_da23d16abc7113ef",
+    "groups": [
+      "main",
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_full_a7bf3095c8bf4bad",
+    "groups": [
+      "main",
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_full_021293b9075018fe",
+    "groups": [
+      "main",
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_full_f74f947917249e3c",
+    "groups": [
+      "main",
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_6d1b6436ec304dca",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_67e6d3891fa4b370",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_3bb3a57ff246a9c1",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_ea8084f831bc1db0",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_05fb0787469f331c",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_05dd0ea251d774b8",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_7431ac826fe1494f",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_3b97eac1614e9a15",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_b2fc892d952767c3",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_c4f5f661bc3389fb",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_73f6eaf8d23a1e4e",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_a89343df23c45e2d",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_baca6023bf3f27d6",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_7d2cbffdbc5eeee6",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_54d6bdac3c3257bf",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_304687d12d42ca42",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_b82724e06c38a398",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_de62cc730041ec3b",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_c8e1240fcdfa385a",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_cc0b0ffb366bd68e",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_cosine_eb8a56cac6fc8da7",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_cosine_f7d57825d9fafb10",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_cosine_3045932a426acf78",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_cosine_04d8bb546026ec71",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_cosine_0927a48bd34723f3",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_mse_f4ae100952cce8f5",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_mse_cb5221155665171f",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_mse_0300efbcfd9ad248",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_mse_8d3804db6590cd73",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_mse_3fa3f09309c138cc",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_no_ot_ac1f71084dcd665b",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_no_ot_3ace714e8948d387",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_no_ot_4a1b2339c713fe7f",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_no_ot_1bb8607b3838eb0a",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_no_ot_6d2051ae770040c8",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_no_distill_61c91ba8893b4658",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_no_distill_101e6e50f07ebf9e",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_no_distill_8b1345cad8e2ff09",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_no_distill_f189e393c4517ab7",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_no_distill_af6371f9d7eef6f2",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_full_868cb7c961e20392",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_full_645f11e641f66079",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_full_93453612365178f0",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_full_7bd7ac587c31e053",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_full_9a00c69de3e0266a",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 0,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_full_e0a7971987a9edbe",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_full_7ccd90804133b7ad",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_full_46e2feca16e08bf0",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_full_8ca578611d14ae7f",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_full_58e5fd3714bc02fc",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 40,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_full_d5dd6180f133fba9",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_full_65b6674c8ebbf642",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_full_bf1326a97a4f4a07",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_full_a9135f7bc1ec4114",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_full_779123a897975b8e",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 100,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_full_f36b4fa61bf3e9c8",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_full_dd20ce5c102e8e5f",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_full_10cd0eac2c887543",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_full_31e6160ecd7067bb",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_full_392bb9a2cd204783",
+    "groups": [
+      "buffer"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 400,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_cosine_cf2049a948312dee",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_cosine_8063a4af3e58108c",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_cosine_d2ad1de0c2199cb7",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_cosine_ecb3af5a696fb61f",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_cosine_b4d52723f1cd2a3f",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "cosine",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_mse_48bb31fe44bad40c",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_mse_fda2ca234cd2f7d2",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_mse_273d364c3d4d790a",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_mse_c61cdaf8d7e9891c",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_mse_ef26eaeab4e72b06",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "mse",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_no_ot_5569cbcf92c2553b",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_no_ot_31e738e7afc01f63",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_no_ot_84b86fc94e0fc478",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_no_ot_ced0fe9aae0cd2c7",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_no_ot_2ba3c6363481635f",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_ot",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s42_no_distill_c00a0626cc5e3352",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s43_no_distill_183f4eff335d0614",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s44_no_distill_7627bf004831cf97",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s45_no_distill_d99d85a92c9c87a2",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_task_s46_no_distill_0170567db291d22d",
+    "groups": [
+      "ablation"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "task",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "no_distill",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_90b0606a323fc1c2",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_1df98f21f5f58d22",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_eb9ed9b13eab4787",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_7355ec9f61a3f366",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_a307b224dac540c3",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_3e90429aad8ab911",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_c723f9f95bc21171",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_0f437da2aa88e1c8",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_bfb90436a268e8d7",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_5d3fb504e2630700",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_972663721fe19938",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.1,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_70b7c98d93cfebc7",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.1,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_ff7e76b34358881b",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.1,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_d74533ca19186fa6",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.1,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_a9a18af1dcf40dd5",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.1,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_f081e300aa13ed44",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_216708ae28807a33",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_01eff1080c6070df",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_4e845283d1b98576",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_4269a26713efbca7",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_da0b95873b119f42",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.2,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_f50a01c6f4035af9",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.2,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_c3956584890d1524",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.2,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_2f6a223d2cbfd1d9",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.2,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_fd21e810e7592b61",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.2,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_4dec16782366d44a",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.2,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_201dd47d61325ad1",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.2,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_16602ff59669bdbd",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.2,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_ed0b399d02771911",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.2,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_68b0f533428c0fc4",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.2,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_e0629f92a44b23d1",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.3,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_ca9dcb4445981b0f",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.3,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_8e788cf86abc3cfb",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.3,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_16a256132b213cfe",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.3,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_7179f64ed986d0b0",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.3,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_f630dd4f2c6c038c",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.3,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_a7abd12f742e94bf",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.3,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_14bcae62953ee219",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.3,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_776fe21b66a8471f",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.3,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_5756b974beec648b",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.3,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_05c282caed586514",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.4,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_274781e5143db6e7",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.4,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_417d2c3e31c33e9d",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.4,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_fe77291ea10f4961",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.4,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_4f4beaafe49cacf6",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.4,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_51b052468ff58d13",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.4,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_c36fb264a1b37926",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.4,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_155c3b56bda83896",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.4,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_4a4a08bdb1f8e863",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.4,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_ff749412ffe37d41",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.4,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_aac658b956d63064",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.5,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_86dcc066b8a1359f",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.5,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_c0f850b338018cd3",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.5,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_6b06a79f5e1bed8b",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.5,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_5d9cabc7d13f5431",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.5,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_c68b0ea3e3191d0c",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.6,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_0c2baec5c28b577a",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.6,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_d55f2315a3c12437",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.6,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_44d83f1dbb7920bb",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.6,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_32c9304f9fcf0531",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.6,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_407385a7fea950e9",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.7,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_5b47222b63fecc4e",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.7,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_101d81565dad7a26",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.7,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_afc0e53106c892cc",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.7,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_d647de68cf489b5d",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.7,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_d35bdabee701a44b",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.7,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_80d2bcc3b70f6737",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.7,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_6551315ebb4bfadb",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.7,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_599120ce37515e63",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.7,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_74ecb904ff05218c",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.7,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_9166ae2d8d1b7048",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.8,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_c716aad0bea96c69",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.8,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_1b77ef3a6ab8418c",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.8,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_b46b7d0c1694f2c6",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.8,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_94c8721ba58f87f0",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.8,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_e3f6dba9d9b6aff2",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.8,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_d100b25f3efde956",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.8,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_cd6d714416f3a92e",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.8,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_bb5eedaddab09a46",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.8,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_721e126084a6306a",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.8,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_ae29e42428455fd1",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.9,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_195313e353e2dc47",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.9,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_d2493c662eb44f56",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.9,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_22c0c8dcb491765e",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.9,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_278ab211803533bf",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.9,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_edd1dbdd0bea4237",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.9,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_0701d7739df7212f",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.9,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_3de15183c567f93f",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.9,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_6ebe129f84660344",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.9,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_858db5b3f9753a35",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 0.9,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_13bfc5b86236c062",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_4f9aa441a1b15dc5",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_7e0f046361f17603",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_0264ee772b01f8c1",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_250b676ca954d4af",
+    "groups": [
+      "alpha"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s42_full_a92265d787e1d5a7",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 42,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s43_full_c28f8e299483d8c2",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 43,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s44_full_187b177377a10dc9",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 44,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s45_full_a3e4d47035a22ba3",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 45,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  },
+  {
+    "id": "saot_corafull_class_s46_full_0af727feaa7c16ea",
+    "groups": [
+      "beta"
+    ],
+    "config": {
+      "method": "saot",
+      "dataset": "corafull",
+      "scenario": "class",
+      "seed": 46,
+      "epochs": 100,
+      "probe_epochs": 2000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "beta": 1.0,
+      "sigma": 0.5,
+      "variant": "full",
+      "buffer": 200,
+      "ot_points": 1024,
+      "node_cap": 0,
+      "source_protocol": "adapted_upstream_clean_evaluation"
+    }
+  }
+]
